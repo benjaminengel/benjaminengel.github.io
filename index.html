@@ -1,399 +1,379 @@
-<!--
-Author: W3layouts
-Author URL: http://w3layouts.com
-License: Creative Commons Attribution 3.0 Unported
-License URL: http://creativecommons.org/licenses/by/3.0/
--->
 <!DOCTYPE HTML>
 <html>
-<!-- awesome fonts -->
-<script src="https://use.fontawesome.com/3cf87e709b.js"></script>
-
-<!-- math ajax -->
-<script type="text/x-mathjax-config">
-    MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
-</script>
-<script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
-
-
 <head>
-    <link rel="icon" href="https://benjaminengel.github.io/favicon.png" type="image/x-png" />
-    <!-- thanks to  Maxim Basinski for the icon. -->
-
-    <title>Benjamin Engel Online Resumé</title>
-    <link href="css/bootstrap.css" rel='stylesheet' type='text/css' />
-    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
-    <script src="js/jquery.min.js"></script>
-    <!-- Custom Theme files -->
-    <link href="css/style.css" rel='stylesheet' type='text/css' />
-    <!-- Custom Theme files -->
+    <link rel="icon" href="favicon.png" type="image/x-png" />
+    <title>Benjamin Engel - Data Science & AI Consultant</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="keywords" content="Preface Responsive web template, Bootstrap Web Templates, Flat Web Templates, Android Compatible web template, 
-Smartphone Compatible web template, free webdesigns for Nokia, Samsung, LG, Sony Ericsson, Motorola web design" />
-    <!-- webfonts -->
+    <meta name="keywords" content="Data Science, AI, Machine Learning, Consulting, Databricks, Azure, Cloud, MLOps" />
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css" />
+    <script src="js/jquery.min.js"></script>
+    <link href="css/style.css" rel="stylesheet" type="text/css" />
     <link href='//fonts.googleapis.com/css?family=Asap:400,700,400italic' rel='stylesheet' type='text/css'>
     <link href='//fonts.googleapis.com/css?family=Open+Sans:400,300,600' rel='stylesheet' type='text/css'>
-    <!-- webfonts -->
-    <!---- start-smoth-scrolling---->
-    <script type="text/javascript" src="js/move-top.js"></script>
-    <script type="text/javascript" src="js/easing.js"></script>
+    <script src="https://use.fontawesome.com/3cf87e709b.js"></script>
+    <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+    </script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
+    <style>
+        .hero-banner {
+            background: linear-gradient(rgba(15, 39, 64, 0.85), rgba(0, 120, 212, 0.75)),
+                        url('https://media.canva.com/v2/image-resize/format:PNG/height:768/quality:100/uri:ifs%3A%2F%2FM%2Fe39cc8fa-15af-4a66-8a54-ca23e36d84a9/watermark:F/width:1360?csig=AAAAAAAAAAAAAAAAAAAAAJF50G-8mSTAq5flQ0SZc6NNgTOoe0oa11AJOR6tMV_u&exp=1798160601&nc=T&osig=AAAAAAAAAAAAAAAAAAAAAGV7MYg0RJQ6j9uF-l7GE7DnjxzFvV-WnbkP9eQWn1IF&signer=media-rpc&token=AAIAAU0AJGUzOWNjOGZhLTE1YWYtNGE2Ni04YTU0LWNhMjNlMzZkODRhOQAAAAABoqq5T6iZptC978Ah-V5YvwCnSwBcQeWUGxtiyHwQKClg3XOCkw&x-canva-quality=thumbnail') center center / cover no-repeat;
+            min-height: 400px;
+        }
+        .new-section { padding: 60px 0; background: #f9f9f9; }
+        .skill-badge { display: inline-block; color: #fff; padding: 8px 16px;
+                       margin: 5px; border-radius: 4px; font-size: 14px; background: #333; }
+        .skill-badge.cloud { background: #0078d4; }
+        .skill-badge.ml { background: #ff6f00; }
+        .skill-badge.db { background: #336791; }
+        .skill-badge.tools { background: #4caf50; }
+        .cert-card { background: #fff; border: 1px solid #ddd; padding: 20px;
+                     margin: 10px 0; border-radius: 8px; }
+        .cert-card h5 { margin-top: 0; }
+        .talk-list { list-style: none; padding: 0; }
+        .talk-list li { padding: 15px; margin: 10px 0; background: #fff;
+                        border-left: 4px solid #0078d4; border-radius: 4px; }
+        .project-card { background: #fff; border: 1px solid #ddd; padding: 20px;
+                        margin: 15px 0; border-radius: 8px; }
+        .project-card .tech { font-size: 13px; color: #666; margin-top: 10px; }
+        .recommendation-card { background: #fff; border: 1px solid #ddd; padding: 20px;
+                        margin: 15px 0; border-radius: 8px; font-style: italic; }
+        .recommendation-card .author { font-style: normal; font-weight: bold;
+                        margin-top: 10px; color: #0078d4; }
+    </style>
     <script type="text/javascript">
         jQuery(document).ready(function($) {
             $(".scroll").click(function(event) {
                 event.preventDefault();
-                $('html,body').animate({
-                    scrollTop: $(this.hash).offset().top
-                }, 1000);
+                $('html,body').animate({ scrollTop: $(this.hash).offset().top }, 1000);
             });
         });
     </script>
-    <!---- start-smoth-scrolling---->
 </head>
 
 <body>
-    <!-- container -->
-    <!-- header -->
-    <div id="home" class="header">
+    <!-- Header -->
+    <div id="home" class="header hero-banner">
         <div class="container">
-            <!-- top-hedader -->
             <div class="top-header">
-                <!-- /logo -->
-                <!--top-nav---->
                 <div class="top-nav">
                     <div class="navigation">
                         <div class="logo">
-                            <h1><a href="index.html"><span>D</span>ata <span>S</span>cience</a></h1>
+                            <h1><a href="index.html"><span>B</span>enjamin <span>E</span>ngel</a></h1>
                         </div>
                         <div class="navigation-right">
                             <span class="menu"><img src="images/menu.png" alt=" " /></span>
-                            <nav class="link-effect-3" id="link-effect-3">
+                            <nav class="link-effect-3">
                                 <ul class="nav1 nav nav-wil">
-                                    <li class="active"><a data-hover="Home" href="index.html">Home</a></li>
-                                    <li><a class="scroll" data-hover="Principles" href="#services">Principles</a></li>
-                                    <li><a class="scroll" data-hover="Projects" href="#work">Projects</a></li>
-                                    <li><a class="scroll" data-hover="Publications" href="#publications">Publications</a></li>
-                                    <li><a class="scroll" data-hover="Links" href="#links">Links</a></li>
+                                    <li class="active"><a href="index.html">Home</a></li>
+                                    <li><a class="scroll" href="#about">About</a></li>
+                                    <li><a class="scroll" href="#skills">Skills</a></li>
+                                    <li><a class="scroll" href="#projects">Projects</a></li>
+                                    <li><a class="scroll" href="#certifications">Certifications</a></li>
+                                    <li><a class="scroll" href="#talks">Talks</a></li>
+                                    <li><a class="scroll" href="#recommendations">Recommendations</a></li>
+                                    <li><a class="scroll" href="#links">Links</a></li>
                                 </ul>
                             </nav>
-                            <!-- script-for-menu -->
-                            <script>
-                                $("span.menu").click(function() {
-                                    $("ul.nav1").slideToggle(300, function() {
-                                        // Animation complete.
-                                    });
-                                });
-                            </script>
-                            <!-- /script-for-menu -->
                         </div>
                         <div class="clearfix"></div>
                     </div>
-                    <!-- /top-hedader -->
                 </div>
                 <div class="banner-info">
                     <div class="col-md-7 header-right">
-                        <h1>
-                            <p>Hi, I'm Ben Engel,</p>
-                            <p>and I have a background in mathematics and computer science.</p>
-                            <p>I've started my journey as a data scientist with a passion for data and AI.</p>
-                            <p>I've worked in many on-premise and cloud projects across various industries, from automotive to health care.</p>
-                            <p>During this project, I've identified business opportunities with my client and solved them in a data-driven way.</p>
-                            <p>Furthermore, I've built data lakes, ETL processes, train models, dashboards and integrated solutions into business processes.</p>
-                            <p>Besides these technical aspects, I've communicated my and the results of my team to product owners and stakeholders and used their feedback to deliver value-driven increments.</p>
+                        <h1 style="color: #fff;">
+                            <p>Hi, I'm Ben Engel, a Data Scientist and AI Consultant.</p>
+                            <p>I've worked across industries — automotive, healthcare, manufacturing, insurance — building data-driven solutions that deliver real business value.</p>
+                            <p>Focus: Data Science platforms, MLOps, Predictive Maintenance, AI Governance and Cloud architecture on Azure and AWS.</p>
                         </h1>
                     </div>
-
                 </div>
             </div>
         </div>
     </div>
-    <!-- about -->
+
+    <!-- About -->
     <div id="about" class="about">
-        <div class="clearfix"> </div>
-        <link href="css/owl.carousel.css" rel="stylesheet">
-        <script src="js/owl.carousel.js"></script>
-        <script>
-            $(document).ready(function() {
-                $("#owl-demo1").owlCarousel({
-                    items: 1,
-                    lazyLoad: false,
-                    autoPlay: true,
-                    navigation: false,
-                    navigationText: false,
-                    pagination: true,
-                });
-            });
-        </script>
-        <!-- Feedback -->
-        <script>
-            $(document).ready(function() {
-                $("#owl-demo3").owlCarousel({
-                    items: 1,
-                    lazyLoad: false,
-                    autoPlay: true,
-                    navigation: false,
-                    navigationText: true,
-                    pagination: true,
-                });
-            });
-        </script>
-    </div>
-    <!-- services -->
-    <div id="services" class="services">
         <div class="container">
             <div class="service-head one text-center">
-                <h3><span>CORE PRINCIPLES</span></h3>
+                <h3><span>ABOUT ME</span></h3>
                 <span class="border one"></span>
             </div>
-            <!-- services-grids -->
-            <div class="wthree_about_right_grids w3l-agile">
-                <div class="col-md-6 wthree_about_right_grid">
-                    <div class="col-xs-4 wthree_about_right_grid_left">
-                        <div class="hvr-rectangle-in">
-                            <i class="fa fa-comments-o" aria-hidden="true"></i>
-                        </div>
-                    </div>
-                    <div class="col-xs-8 wthree_about_right_grid_right">
-                        <h4>Dialog</h4>
-                        <p>Starting with the dialogue helps to identify the imidate needs. But keeping it up and broaden the exchange will show us mid and long term opportunities and guide us to deeper business understanding and higher business value in
-                            return.
-                        </p>
-                    </div>
-                    <div class="clearfix"> </div>
-                </div>
-                <div class="col-md-6 wthree_about_right_grid">
-                    <div class="col-xs-4 wthree_about_right_grid_left">
-                        <div class="hvr-rectangle-in">
-                            <i class="fa fa-wrench"></i>
-                        </div>
-                    </div>
-                    <div class="col-xs-8 wthree_about_right_grid_right">
-                        <h4>Practical</h4>
-                        <p>Opt for the best fitting solution for the client rather than the latest technology hype. Our goal is to provide a solution that is as adaptable as needed with minimal complexity. So it will work in the day to day business robust
-                            and reliable.</p>
-                    </div>
-                    <div class="clearfix"> </div>
-                </div>
-                <div class="col-md-6 wthree_about_right_grid">
-                    <div class="col-xs-4 wthree_about_right_grid_left">
-                        <div class="hvr-rectangle-in">
-                            <i class="fa fa-diamond" aria-hidden="true"></i>
-                        </div>
-                    </div>
-                    <div class="col-xs-8 wthree_about_right_grid_right">
-                        <h4>Value</h4>
-                        <p>Define with the client, what would be valuable, and how to measure it. From there were deriving tasks and metrics to set the path for our data journey. During our data journey, we keep up the dialogue to ensure we're always on
-                            track. So we can address obstacles early and find proper solutions to make the most of our time and budget.
-                        </p>
-                    </div>
-                    <div class="clearfix"> </div>
-                </div>
-                <div class="col-md-6 wthree_about_right_grid">
-                    <div class="col-xs-4 wthree_about_right_grid_left">
-                        <div class="hvr-rectangle-in">
-                            <i class="fa fa-area-chart" aria-hidden="true"></i>
-                        </div>
-                    </div>
-                    <div class="col-xs-8 wthree_about_right_grid_right">
-                        <h4>Adapt</h4>
-                        <p> Business is innovatively changing. So our solution should adapt to it. To empower our data-driven solution to do so, we need to make our it aware of changes and give it the ability to work with feedback.
-                        </p>
-                    </div>
-                    <div class="clearfix"> </div>
-                </div>
-                <div class="clearfix"> </div>
-            </div>
-
-            <!-- services-grids -->
-        </div>
-    </div>
-    <!-- services -->
-
-    <div class="experience" id="experience">
-        <div class="container">
-            <!-- experience -->
-            <div id="work" class="work">
-                <div class="container">
-                    <!-- <div class="col-md-12 w3-agileits-info" id="workexperience"> -->
-
-                    <div data-brackets-id="928" class="service-head text-center">
-                        <h3 data-brackets-id="930"><span data-brackets-id="931">PROJECTS</span></h3>
-                        <span data-brackets-id="932" class="border one"></span>
-                        <br>
-                    </div>
-
-                    <div class="experience-grids">
-                        <div class="timeline-panel-title">
-                            <h3>2018 - NOW</h3>
-                        </div>
-                        <div class="timeline-panel-item">
-                            <h4> System Vertrieb Alexander GmbH: Consultant for Big Data/Analytics & IOT</h4>
-
-                            <p>As Consultant and Data Scientist at SVA I developed various workshops on big data technologies and data science topics. Besides that I've implemented solutions data science solutions for customers and designed show cases for
-                                SVA. I adapted DevOp procedures to develop in a reproducable maner and deploy my work in a reliable and reproducable way. Besides my strong python knowlage I've learned to work with several big data and DevOp technologies
-                                like Kafka, ansible, MapR, Splunk and many more.</p>
-
-                        </div>
-                        <div class="clearfix"> </div>
-                    </div>
-
-                    <div class="experience-grids">
-                        <div class="timeline-panel-title">
-                            <h3>2017 - 2018</h3>
-                        </div>
-                        <div class="timeline-panel-item">
-                            <h4>Krier Information: Data Scientist</h4>
-
-                            <p>As Data Scientist at KI I developed a data driven software components for our customers as well as buld and maintained various data pipelines. Besides that I've ported one of our ussines solutions to in docker to make it flexible
-                                and portable for demos. In additon I've designed and implemented a system, with Keras and Tensorflow, for feature extraction from images with a human feedback loop. </p>
-
-                        </div>
-                        <div class="clearfix"> </div>
-                    </div>
-                    <div class="experience-grids experience-grids-btm">
-                        <div class="timeline-panel-title">
-                            <h3>2017</h3>
-                        </div>
-                        <div class="timeline-panel-item">
-                            <h4>EventZebra: Data Scientist &amp; Developer</h4>
-                            <p>
-                                As part of the core research and development team I aggregated data via scrapingand and performed various data and text mining tasks on them. Furthermore did research and imprementation of an recommender system prototype with an API. I also build up of
-                                an containerized Linux software stack, for greater flexebility and scalability.
-                            </p>
-                        </div>
-                        <div class="clearfix"> </div>
-                    </div>
-                    <div class="experience-grids w3-agileits">
-                        <div class="timeline-panel-title">
-                            <h3>2007 - 2014</h3>
-                        </div>
-                        <div class="timeline-panel-item">
-                            <h4>Private Tutor</h4>
-
-                            <p>As a private tutor I teached individual and small groups of students in analysis I + II, geometry I + II, ordinary differential equations on a regular bases and teached crash courses in these subjects. Besides that, I offered
-                                final thesis coaching and assistance for $\LaTeX$. </p>
-
-                        </div>
-
-                        <div class="clearfix"> </div>
-                    </div>
-
-                    <div class="experience-grids w3-agileits">
-                        <div class="timeline-panel-title">
-                            <h3>2004 - 2007</h3>
-                        </div>
-                        <div class="timeline-panel-item">
-                            <h4>Private Tutor</h4>
-
-
-                            <p> As a private tutor I teached individual and small groups of A level students in mathematics and physics in order to prepare them for regular and final exams. I also teached crash courses in these subjects. </p>
-
-
-                        </div>
-
-                        <div class="clearfix"> </div>
-                    </div>
-
-                    <!-- </div> -->
+            <div class="row" style="padding: 30px 0;">
+                <div class="col-md-8 col-md-offset-2">
+                    <p style="font-size: 16px; line-height: 1.8;">
+                        With over 8 years of experience in data science and AI consulting, I specialize in building end-to-end data solutions — from requirement gathering and architecture design to implementation and deployment. I've worked with clients ranging from startups to large enterprises like BMW, Klüber, Daimler, and Rational.
+                    </p>
+                    <p style="font-size: 16px; line-height: 1.8;">
+                        My approach combines technical depth with business understanding: I believe in starting with dialogue, choosing practical solutions over hype, defining measurable value, and building systems that adapt to change.
+                    </p>
+                    <p style="font-size: 16px; line-height: 1.8;">
+                        <strong>Key achievements:</strong><br>
+                        • Klüber: Over 355 person-days commissioned, active customer since 2020<br>
+                        • Presales experience with 70+ clients<br>
+                        • Led teams of up to 7 data scientists<br>
+                        • Multiple certifications including Databricks Solution Architect Champion, Databricks Certified Associate ML Practitioner, and Professional Scrum Master I
+                    </p>
                 </div>
             </div>
         </div>
     </div>
-    <!--work-experience-->
-    <div id="publications" class="publications">
+
+    <!-- Skills -->
+    <div id="skills" class="new-section">
         <div class="container">
             <div class="service-head text-center">
-                <h3><span>PUBLICATIONS AND TALKS</span></h3>
+                <h3><span>TECHNICAL SKILLS</span></h3>
                 <span class="border one"></span>
             </div>
-            <div class="time-main w3l-agile">
-
-                <ul class="col-md-6 timeline">
-
-                    <li>
-                        <div class="timeline-badge info"><i class="fa fa-graduation-cap" aria-hidden="true"></i></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4 class="timeline-title"> 2021: GTC21 E32757 – Accelerating Anomaly Detection</h4>
-                            </div>
-                            <div class="timeline-body">
-                                <p>Accelerate your anomaly detection pipeline from days to minutes by identifying bottlenecks and addressing them with appropriate architectural changes. Or why GPU's are faster than a compute cluster and hands-on example
-                                    where Nvidia RAPIDS can help to speed up your preprocessing.</p>
-                            </div>
-                        </div>
-                    </li>
-
-
-                    <li>
-                        <div class="timeline-badge info"><i class="fa fa-graduation-cap" aria-hidden="true"></i></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4 class="timeline-title"> 2021: Rock Your Data - Predictive Maintenance und KI in der Fertigung
-                                </h4>
-                            </div>
-                            <div class="timeline-body">
-                                <p>We talk about best practices from various predictive maintenance projects and demonstrate best practices and procedures to guide these projects to success. We'll talk about how we've helped clients to identify and prioritize
-                                    use-cases, implemented them and how we build a feedback loop with the maintenance personnel on the shop floor.</p>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li>
-                        <div class="timeline-badge info"><i class="fa fa-graduation-cap" aria-hidden="true"></i></div>
-                        <div class="timeline-panel">
-                            <div class="timeline-heading">
-                                <h4 class="timeline-title"> 2014: <a href="https://arxiv.org/abs/1412.4603">Log-concavity of the overpartition
-                                        function</a></h4>
-                            </div>
-                            <div class="timeline-body">
-                                <p>We prove that the overpartition function $\overline{p}(n)$ is $\log$-concave for all $n \ge 2.$ The proof is based on Sills Rademacher type series for $\overline{p}(n)$ and inspired by DeSalvo and Pak’s proof for the partition
-                                    function.
-                                </p>
-                            </div>
-                        </div>
-                    </li>
-
-
-
+            <div class="row" style="padding: 30px 0;">
+                <div class="col-md-4">
+                    <h4>☁️ Cloud Platforms</h4>
+                    <span class="skill-badge cloud">Azure</span>
+                    <span class="skill-badge cloud">AWS</span>
+                    <span class="skill-badge cloud">Databricks</span>
+                    <span class="skill-badge cloud">Azure IoT Hub</span>
+                    <span class="skill-badge cloud">Azure Event Hub</span>
+                </div>
+                <div class="col-md-4">
+                    <h4>🤖 Machine Learning & AI</h4>
+                    <span class="skill-badge ml">TensorFlow</span>
+                    <span class="skill-badge ml">Keras</span>
+                    <span class="skill-badge ml">Scikit-Learn</span>
+                    <span class="skill-badge ml">spaCy</span>
+                    <span class="skill-badge ml">NLTK</span>
+                    <span class="skill-badge ml">Hugging Face</span>
+                    <span class="skill-badge ml">XGBoost</span>
+                    <span class="skill-badge ml">RAPIDS</span>
+                    <span class="skill-badge ml">PyOD</span>
+                </div>
+                <div class="col-md-4">
+                    <h4>🗄️ Data & Databases</h4>
+                    <span class="skill-badge db">PostgreSQL</span>
+                    <span class="skill-badge db">Apache Spark</span>
+                    <span class="skill-badge db">Apache Kafka</span>
+                    <span class="skill-badge db">Apache Airflow</span>
+                    <span class="skill-badge db">Trino</span>
+                    <span class="skill-badge db">Minio</span>
+                </div>
+                <div class="col-md-4">
+                    <h4>🛠️ DevOps & Tools</h4>
+                    <span class="skill-badge tools">Docker</span>
+                    <span class="skill-badge tools">GitLab</span>
+                    <span class="skill-badge tools">Ansible</span>
+                    <span class="skill-badge tools">Jenkins</span>
+                    <span class="skill-badge tools">MLflow</span>
+                    <span class="skill-badge tools">Grafana</span>
+                    <span class="skill-badge tools">Prometheus</span>
+                    <span class="skill-badge tools">JupyterHub</span>
+                </div>
+                <div class="col-md-4">
+                    <h4>🐍 Programming Languages</h4>
+                    <span class="skill-badge">Python</span>
+                    <span class="skill-badge">Bash</span>
+                    <span class="skill-badge">Scala</span>
+                    <span class="skill-badge">R</span>
+                </div>
+                <div class="col-md-4">
+                    <h4>📊 Visualization & BI</h4>
+                    <span class="skill-badge tools">Apache Superset</span>
+                    <span class="skill-badge tools">Plotly</span>
+                    <span class="skill-badge tools">Bokeh</span>
+                    <span class="skill-badge tools">Matplotlib</span>
+                    <span class="skill-badge tools">Shiny</span>
+                </div>
             </div>
-
         </div>
     </div>
-    <!-- /header -->
-    <div class="footer" id="links">
 
+    <!-- Projects -->
+    <div id="projects" class="new-section">
         <div class="container">
+            <div class="service-head text-center">
+                <h3><span>KEY PROJECTS</span></h3>
+                <span class="border one"></span>
+            </div>
+            <div class="row" style="padding: 30px 0;">
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h4>KADABRA – On-Prem Data Science Platform</h4>
+                        <p><strong>Client:</strong> Klüber | <strong>Period:</strong> 10/2021 – present | <strong>Role:</strong> Architect & Project Lead</p>
+                        <p>Built an on-premise data science FOSS platform for production optimization, minimizing costs for tribological investigations. Centralized and harmonized various OT and IT data sources under strict security requirements. Leading a team of 5, currently migrating to Azure Cloud.</p>
+                        <p class="tech"><strong>Technologies:</strong> Python, R/Shiny, VMWare, Ubuntu, Docker (rootless), Minio, Trino, Airflow, GitLab, JupyterHub, Nginx, Prometheus, Grafana, PostgreSQL, HashiCorp Vault, MLflow</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h4>PREDIMA – Predictive Maintenance Solution</h4>
+                        <p><strong>Client:</strong> BMW | <strong>Period:</strong> 03/2021 – 11/2023 | <strong>Role:</strong> Data Scientist, Architect & Project Lead</p>
+                        <p>Built a multi-tenant hybrid predictive maintenance solution for multiple sites in Germany and Austria following DevOps best practices. Managed a team of 6 with Scrum framework.</p>
+                        <p class="tech"><strong>Technologies:</strong> Python, Databricks, Azure IoT Hub, Azure Event Hub, Azure DevOps, Splunk</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h4>PNR – Real-time Passenger Data Processing</h4>
+                        <p><strong>Client:</strong> ITZ | <strong>Period:</strong> 06/2018 – 07/2019 | <strong>Role:</strong> Platform Engineer & Operations</p>
+                        <p>Built and operated a big data solution for real-time processing of passenger data. Main responsibility for SELinux, Kafka, and Cassandra support.</p>
+                        <p class="tech"><strong>Technologies:</strong> SELinux, Docker, Bash, Ansible, RHEL, Kafka, Cassandra, GitLab, Jenkins, Python</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h4>Rational – Delta Lake & IoT Integration</h4>
+                        <p><strong>Client:</strong> Rational | <strong>Period:</strong> 07/2021 – 11/2021 | <strong>Role:</strong> Data Scientist</p>
+                        <p>Architected and built a Delta Lake in Azure using Databricks. Integrated IoT data sources from end devices and on-premise data sources. Analyzed failure cases and customer inquiries using modern data mining methods.</p>
+                        <p class="tech"><strong>Technologies:</strong> Azure, Databricks, Spark, Plotly, Bokeh, Scikit-Learn, TensorFlow, HDB-Scan, MLflow</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h4>Data Mining Team Lead</h4>
+                        <p><strong>Client:</strong> SVA | <strong>Period:</strong> 04/2022 – present | <strong>Role:</strong> Team Lead</p>
+                        <p>Leading a team of 7 focused on classical ML, AI Governance, Time Series Analysis, and Predictive Maintenance. Managing presales, coordinating cross-selling initiatives (Elastic, Splunk), and building know-how in Autoencoders, Watsonx, and EU AI Act.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="project-card">
+                        <h4>Auto Immobilien Rating</h4>
+                        <p><strong>Client:</strong> Krier Information | <strong>Period:</strong> 01/2018 – 03/2018 | <strong>Role:</strong> Data Scientist</p>
+                        <p>Developed and implemented deep learning strategies for extracting features from real estate images for price indication.</p>
+                        <p class="tech"><strong>Technologies:</strong> Keras, TensorFlow, Python, Docker, Git, PostgreSQL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Certifications -->
+    <div id="certifications" class="new-section">
+        <div class="container">
+            <div class="service-head text-center">
+                <h3><span>CERTIFICATIONS & EDUCATION</span></h3>
+                <span class="border one"></span>
+            </div>
+            <div class="row" style="padding: 30px 0;">
+                <div class="col-md-6">
+                    <div class="cert-card">
+                        <h5>🏆 Databricks Solution Architect Champion</h5>
+                        <p>Advanced certification for designing and implementing Databricks solutions at scale.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h5>🏆 Databricks Certified Associate ML Practitioner</h5>
+                        <p>Certification for machine learning practitioners using Databricks.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h5>🏆 Professional Scrum Master I (PSM I)</h5>
+                        <p>Certified Scrum Master for agile project management.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h5>📚 Databricks Tech Champion</h5>
+                        <p>Internal recognition for Databricks expertise.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="cert-card">
+                        <h5>📚 Azure Databricks Core</h5>
+                        <p>Training on core Databricks concepts for Azure.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h5>📚 Astronomer Certification for Airflow Fundamentals</h5>
+                        <p>Certification for Apache Airflow workflow orchestration.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h5>📚 Dataiku Level 1</h5>
+                        <p>Training on Dataiku visual AI platform.</p>
+                    </div>
+                    <div class="cert-card">
+                        <h5>📚 DataCamp Data Science Career Track</h5>
+                        <p>Comprehensive data science training program.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Talks -->
+    <div id="talks" class="new-section">
+        <div class="container">
+            <div class="service-head text-center">
+                <h3><span>TALKS & PUBLICATIONS</span></h3>
+                <span class="border one"></span>
+            </div>
+            <div class="row" style="padding: 30px 0;">
+                <div class="col-md-12">
+                    <ul class="talk-list">
+                        <li><strong>2026: Elastic On Tour</strong> – KI Assistenten zur Lösung von Business Problemen</li>
+                        <li><strong>2026: Blue Carpet</strong> – Vom Startsignal bis zur Zielflagge: Strategie und Rules im KI-Rennen</li>
+                        <li><strong>2025: Big Data & AI World</strong> – AI Hype: Potpourri der Möglichkeiten anhand umgesetzter Projekte</li>
+                        <li><strong>2025: KI Ready – KI in the City</strong> – Wie durch geschickten Einsatz von KI Wiesbaden ein Problem löste</li>
+                        <li><strong>2025: Microsoft Solution Days</strong> – Den Kaffee kocht heute der Copilot / AI im Business</li>
+                        <li><strong>2024: Microsoft Solution Days</strong> – AI Demystified & AI Lifecycle Management (MLOps on Azure)</li>
+                        <li><strong>2024: FLI</strong> – KI in der Praxis: Approach, Stolpersteine, Best Practices</li>
+                        <li><strong>2024: Falk IT</strong> – Keynote</li>
+                        <li><strong>2021: GTC E32757</strong> – Accelerating Anomaly Detection (GPU vs. Compute Cluster, NVIDIA RAPIDS)</li>
+                        <li><strong>2021: Rock Your Data</strong> – Predictive Maintenance und KI in der Fertigung</li>
+                        <li><strong>2019: Rock Your Data</strong> – Veranstaltungsmoderation</li>
+                        <li><strong>2014: arXiv</strong> – <a href="https://arxiv.org/abs/1412.4603">Log-concavity of the overpartition function</a> (Mathematik)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recommendations -->
+    <div id="recommendations" class="new-section">
+        <div class="container">
+            <div class="service-head text-center">
+                <h3><span>RECOMMENDATIONS</span></h3>
+                <span class="border one"></span>
+            </div>
+            <div class="row" style="padding: 30px 0;">
+                <div class="col-md-4">
+                    <div class="recommendation-card">
+                        <p>"Benjamin durchdringt komplexe Zusammenhänge mit einer beeindruckenden Weitsicht und schafft es gleichzeitig, Kunden so abzuholen, dass sie sich jederzeit verstanden fühlen. Dabei ist Benjamins ehrliche Begeisterung für die Inhalte absolut ansteckend."</p>
+                        <p class="author">— Lisa Fischer, Team Lead Data Science Cloud</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="recommendation-card">
+                        <p>"Seine ruhige, strukturierte Art sowie seine hohe Zuverlässigkeit werden von unseren Kunden geschätzt. Für einen unserer langjährigen Kunden ist er seit Jahren ein anerkannter Trusted Advisor im Bereich Data Science and Big Data."</p>
+                        <p class="author">— Nisha Stolzenberg, Vertrieb</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="recommendation-card">
+                        <p>"Seine fachliche Kompetenz sorgte insbesondere in PreSales-Gesprächen mit Neukunden für eine zielgruppenorientierte Beratung und ermöglichte zahlreiche, gewinnbringende Kundenprojekte."</p>
+                        <p class="author">— Christina David, Teamleitung KI-Consulting</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Links / Footer -->
+    <div class="footer" id="links">
+        <div class="container">
             <div class="service-head one text-center">
-                <h3><span>LINKS</span></h3>
+                <h3><span>CONNECT</span></h3>
                 <span class="border two"></span>
             </div>
             <ul class="social-icons two">
-                <li>
-                    <a href="https://www.linkedin.com/in/ben-engel-91a9741a6" class="fa fa-linkedin fa-lg" aria-hidden="true"></a>
-                </li>
-                <li>
-                    <a href="https://www.xing.com/profile/Benjamin_Engel19" class="fa fa-xing fa-lg" aria-hidden="true"></a>
-                </li>
-                <li>
-                    <a href="https://arxiv.org/find/math/1/au:+Engel_B/0/1/0/all/0/1" class="fa fa-book fa-lg" aria-hidden="true"></a>
-                </li>
-                <li>
-                    <a href="https://gitlab.com/engel.benjamin" class="fa fa-gitlab fa-lg" aria-hidden="true"></a>
-                </li>
-                <li>
-                    <a href="https://github.com/benjaminengel" class="fa fa-github fa-lg" aria-hidden="true"></a>
-                </li>
+                <li><a href="https://www.linkedin.com/in/ben-engel-91a9741a6" class="fa fa-linkedin fa-lg" aria-hidden="true"></a></li>
+                <li><a href="https://www.xing.com/profile/Benjamin_Engel19" class="fa fa-xing fa-lg" aria-hidden="true"></a></li>
+                <li><a href="https://arxiv.org/find/math/1/au:+Engel_B/0/1/0/all/0/1" class="fa fa-book fa-lg" aria-hidden="true"></a></li>
+                <li><a href="https://gitlab.com/engel.benjamin" class="fa fa-gitlab fa-lg" aria-hidden="true"></a></li>
+                <li><a href="https://github.com/benjaminengel" class="fa fa-github fa-lg" aria-hidden="true"></a></li>
             </ul>
-
         </div>
         <center>
             <div class="copy_right">
-                <p class="copy_right">© 2016 Resume. All rights reserved | Design by <a class="copy_right" href="http://w3layouts.com/">W3layouts</a></p>
+                <p class="copy_right">© 2024 Benjamin Engel. All rights reserved.</p>
             </div>
         </center>
     </div>
 
 </body>
-
 </html>
