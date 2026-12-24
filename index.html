@@ -1,378 +1,470 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="favicon.png" type="image/x-png" />
-    <title>Benjamin Engel - Data Science & AI Consultant</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <meta name="keywords" content="Data Science, AI, Machine Learning, Consulting, Databricks, Azure, Cloud, MLOps" />
-    <link href="css/bootstrap.css" rel="stylesheet" type="text/css" />
-    <script src="js/jquery.min.js"></script>
-    <link href="css/style.css" rel="stylesheet" type="text/css" />
-    <link href='//fonts.googleapis.com/css?family=Asap:400,700,400italic' rel='stylesheet' type='text/css'>
-    <link href='//fonts.googleapis.com/css?family=Open+Sans:400,300,600' rel='stylesheet' type='text/css'>
+    <title>Benjamin Engel — Data Science Leader & AI Architect</title>
+    <meta name="description" content="Benjamin Engel: Data Science leader and AI architect. 8+ years building production ML platforms, MLOps and predictive maintenance for global enterprises on Azure and AWS.">
+    <meta name="keywords" content="Data Science, AI, Machine Learning, MLOps, Team Lead, Databricks, Azure, Cloud, Consulting" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
     <script src="https://use.fontawesome.com/3cf87e709b.js"></script>
-    <script type="text/x-mathjax-config">
-        MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
-    </script>
-    <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.0/MathJax.js?config=TeX-MML-AM_CHTML'></script>
     <style>
-        .hero-banner {
-            background: linear-gradient(rgba(15, 39, 64, 0.85), rgba(0, 120, 212, 0.75)),
-                        url('https://media.canva.com/v2/image-resize/format:PNG/height:768/quality:100/uri:ifs%3A%2F%2FM%2Fe39cc8fa-15af-4a66-8a54-ca23e36d84a9/watermark:F/width:1360?csig=AAAAAAAAAAAAAAAAAAAAAJF50G-8mSTAq5flQ0SZc6NNgTOoe0oa11AJOR6tMV_u&exp=1798160601&nc=T&osig=AAAAAAAAAAAAAAAAAAAAAGV7MYg0RJQ6j9uF-l7GE7DnjxzFvV-WnbkP9eQWn1IF&signer=media-rpc&token=AAIAAU0AJGUzOWNjOGZhLTE1YWYtNGE2Ni04YTU0LWNhMjNlMzZkODRhOQAAAAABoqq5T6iZptC978Ah-V5YvwCnSwBcQeWUGxtiyHwQKClg3XOCkw&x-canva-quality=thumbnail') center center / cover no-repeat;
-            min-height: 400px;
+        :root {
+            --bg: #0d1117;
+            --surface: #161b22;
+            --surface-2: #1c2331;
+            --border: #2b3444;
+            --text: #e6edf3;
+            --text-muted: #9aa7b5;
+            --accent: #2dd4bf;
+            --accent-2: #d4a94e;
+            --max-width: 1080px;
         }
-        .new-section { padding: 60px 0; background: #f9f9f9; }
-        .skill-badge { display: inline-block; color: #fff; padding: 8px 16px;
-                       margin: 5px; border-radius: 4px; font-size: 14px; background: #333; }
-        .skill-badge.cloud { background: #0078d4; }
-        .skill-badge.ml { background: #ff6f00; }
-        .skill-badge.db { background: #336791; }
-        .skill-badge.tools { background: #4caf50; }
-        .cert-card { background: #fff; border: 1px solid #ddd; padding: 20px;
-                     margin: 10px 0; border-radius: 8px; }
-        .cert-card h5 { margin-top: 0; }
-        .talk-list { list-style: none; padding: 0; }
-        .talk-list li { padding: 15px; margin: 10px 0; background: #fff;
-                        border-left: 4px solid #0078d4; border-radius: 4px; }
-        .project-card { background: #fff; border: 1px solid #ddd; padding: 20px;
-                        margin: 15px 0; border-radius: 8px; }
-        .project-card .tech { font-size: 13px; color: #666; margin-top: 10px; }
-        .recommendation-card { background: #fff; border: 1px solid #ddd; padding: 20px;
-                        margin: 15px 0; border-radius: 8px; font-style: italic; }
-        .recommendation-card .author { font-style: normal; font-weight: bold;
-                        margin-top: 10px; color: #0078d4; }
-    </style>
-    <script type="text/javascript">
-        jQuery(document).ready(function($) {
-            $(".scroll").click(function(event) {
-                event.preventDefault();
-                $('html,body').animate({ scrollTop: $(this.hash).offset().top }, 1000);
-            });
-        });
-    </script>
-</head>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            font-weight: 400;
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
 
+        /* ---------- Navigation ---------- */
+        .nav {
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(13, 17, 23, 0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 16px 24px;
+        }
+        .nav-logo {
+            font-family: 'Fraunces', serif;
+            font-size: 1.15rem; font-weight: 700; color: var(--text);
+        }
+        .nav-logo span { color: var(--accent); }
+        .nav-links { display: flex; gap: 28px; list-style: none; }
+        .nav-links a {
+            color: var(--text-muted); font-size: 0.9rem; font-weight: 500;
+            transition: color .2s;
+        }
+        .nav-links a:hover { color: var(--text); text-decoration: none; }
+        .nav-toggle { display: none; background: none; border: none; color: var(--text); font-size: 1.4rem; cursor: pointer; }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            position: relative;
+            background:
+                linear-gradient(100deg, rgba(13,17,23,0.92) 40%, rgba(13,17,23,0.35) 100%),
+                url('https://media.canva.com/v2/image-resize/format:PNG/height:768/quality:100/uri:ifs%3A%2F%2FM%2F88c680cf-d6f0-4da3-b243-30eccb0ce62f/watermark:F/width:1360?csig=AAAAAAAAAAAAAAAAAAAAANO_WHJfjASkQrbDKWoUSklf10LHNk1ZJ_IiktIcpra3&exp=1798163213&nc=T&osig=AAAAAAAAAAAAAAAAAAAAAM8szFFJomnLQ5oH4RDrmPdxB3EBvFgMRobg9gsgtg82&signer=media-rpc&token=AAIAAU0AJDg4YzY4MGNmLWQ2ZjAtNGRhMy1iMjQzLTMwZWNjYjBjZTYyZgAAAAABoqrhKsgssTOBc5dqhlFQdFm9eRlEqTG4X2F4pKmY0PGhks6RRA&x-canva-quality=thumbnail') center right / cover no-repeat;
+            border-bottom: 1px solid var(--border);
+        }
+        .hero-inner {
+            max-width: var(--max-width); margin: 0 auto;
+            padding: 96px 24px 80px;
+        }
+        .hero-kicker {
+            color: var(--accent); font-size: 0.85rem; font-weight: 600;
+            letter-spacing: 0.12em; text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        .hero h1 {
+            font-family: 'Fraunces', serif;
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-weight: 700; line-height: 1.15;
+            max-width: 640px; margin-bottom: 20px;
+        }
+        .hero h1 em { font-style: normal; color: var(--accent); }
+        .hero p {
+            max-width: 560px; color: var(--text-muted);
+            font-size: 1.05rem; margin-bottom: 32px;
+        }
+
+        /* ---------- Metric tiles ---------- */
+        .metrics {
+            display: grid; grid-template-columns: repeat(4, 1fr);
+            gap: 16px; max-width: var(--max-width);
+            margin: -44px auto 0; padding: 0 24px;
+            position: relative; z-index: 5;
+        }
+        .metric {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px 18px;
+            text-align: left;
+        }
+        .metric .value {
+            font-family: 'Fraunces', serif;
+            font-size: 1.7rem; font-weight: 700; color: var(--accent);
+        }
+        .metric .label { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+
+        /* ---------- Sections ---------- */
+        section { max-width: var(--max-width); margin: 0 auto; padding: 72px 24px; }
+        .section-kicker {
+            color: var(--accent-2); font-size: 0.8rem; font-weight: 600;
+            letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px;
+        }
+        h2 {
+            font-family: 'Fraunces', serif;
+            font-size: 1.9rem; font-weight: 700; margin-bottom: 28px;
+        }
+
+        /* ---------- Principles ---------- */
+        .principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+        .principle {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 10px; padding: 24px;
+        }
+        .principle h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--text); }
+        .principle h3 span { color: var(--accent); margin-right: 8px; font-family: 'Fraunces', serif; }
+        .principle p { font-size: 0.92rem; color: var(--text-muted); }
+
+        /* ---------- Projects ---------- */
+        .projects { display: grid; gap: 18px; }
+        .project {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 10px; padding: 26px;
+        }
+        .project-meta {
+            display: flex; gap: 14px; flex-wrap: wrap;
+            font-size: 0.78rem; color: var(--text-muted);
+            margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.06em;
+        }
+        .project-meta .role { color: var(--accent); font-weight: 600; }
+        .project h3 { font-size: 1.2rem; margin-bottom: 10px; }
+        .project p { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 12px; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+        .tag {
+            font-size: 0.72rem; padding: 4px 10px; border-radius: 20px;
+            background: var(--surface-2); color: var(--text-muted);
+            border: 1px solid var(--border);
+        }
+
+        /* ---------- Skills ---------- */
+        .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+        .skill-group h3 {
+            font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em;
+            color: var(--text-muted); margin-bottom: 12px;
+        }
+        .skills-grid .tags .tag { font-size: 0.8rem; padding: 6px 12px; color: var(--text); }
+
+        /* ---------- Certifications ---------- */
+        .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .cert {
+            display: flex; align-items: center; gap: 12px;
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 8px; padding: 14px 18px; font-size: 0.9rem;
+        }
+        .cert i { color: var(--accent-2); }
+
+        /* ---------- Talks ---------- */
+        .talks { list-style: none; }
+        .talks li {
+            display: grid; grid-template-columns: 90px 1fr;
+            gap: 18px; padding: 16px 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .talks .year { color: var(--accent-2); font-weight: 600; font-size: 0.9rem; }
+        .talks .title { font-size: 0.95rem; }
+        .talks .venue { color: var(--text-muted); font-size: 0.85rem; }
+
+        /* ---------- Recommendations ---------- */
+        .recs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .rec {
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 10px; padding: 24px;
+        }
+        .rec blockquote { font-size: 0.9rem; color: var(--text-muted); font-style: italic; margin-bottom: 14px; }
+        .rec .who { font-size: 0.82rem; }
+        .rec .who strong { color: var(--text); display: block; }
+        .rec .who span { color: var(--text-muted); }
+
+        /* ---------- Footer ---------- */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 48px 24px; text-align: center;
+        }
+        .social { display: flex; justify-content: center; gap: 22px; margin-bottom: 20px; }
+        .social a { color: var(--text-muted); font-size: 1.4rem; }
+        .social a:hover { color: var(--accent); }
+        .copyright { color: var(--text-muted); font-size: 0.8rem; }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 820px) {
+            .metrics { grid-template-columns: repeat(2, 1fr); }
+            .principles, .skills-grid, .certs, .recs { grid-template-columns: 1fr; }
+            .nav-links {
+                display: none; position: absolute; top: 60px; left: 0; right: 0;
+                flex-direction: column; background: var(--surface);
+                padding: 20px 24px; border-bottom: 1px solid var(--border);
+            }
+            .nav-links.open { display: flex; }
+            .nav-toggle { display: block; }
+        }
+    </style>
+</head>
 <body>
-    <!-- Header -->
-    <div id="home" class="header hero-banner">
-        <div class="container">
-            <div class="top-header">
-                <div class="top-nav">
-                    <div class="navigation">
-                        <div class="logo">
-                            <h1><a href="index.html"><span>B</span>enjamin <span>E</span>ngel</a></h1>
-                        </div>
-                        <div class="navigation-right">
-                            <span class="menu"><img src="images/menu.png" alt=" " /></span>
-                            <nav class="link-effect-3">
-                                <ul class="nav1 nav nav-wil">
-                                    <li class="active"><a href="index.html">Home</a></li>
-                                    <li><a class="scroll" href="#about">About</a></li>
-                                    <li><a class="scroll" href="#skills">Skills</a></li>
-                                    <li><a class="scroll" href="#projects">Projects</a></li>
-                                    <li><a class="scroll" href="#certifications">Certifications</a></li>
-                                    <li><a class="scroll" href="#talks">Talks</a></li>
-                                    <li><a class="scroll" href="#recommendations">Recommendations</a></li>
-                                    <li><a class="scroll" href="#links">Links</a></li>
-                                </ul>
-                            </nav>
-                        </div>
-                        <div class="clearfix"></div>
-                    </div>
-                </div>
-                <div class="banner-info">
-                    <div class="col-md-7 header-right">
-                        <h1 style="color: #fff;">
-                            <p>Hi, I'm Ben Engel, a Data Scientist and AI Consultant.</p>
-                            <p>I've worked across industries — automotive, healthcare, manufacturing, insurance — building data-driven solutions that deliver real business value.</p>
-                            <p>Focus: Data Science platforms, MLOps, Predictive Maintenance, AI Governance and Cloud architecture on Azure and AWS.</p>
-                        </h1>
-                    </div>
-                </div>
-            </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo"><span>B</span>E</a>
+            <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#principles">Principles</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#talks">Talks</a></li>
+                <li><a href="#recommendations">Recommendations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-inner">
+            <p class="hero-kicker">Data Science Leader &amp; AI Architect</p>
+            <h1>Turning data into <em>production value</em> — from POC to operations.</h1>
+            <p>8+ years building data science platforms and ML solutions for global enterprises in automotive, manufacturing, healthcare and insurance. Team lead, architect and trusted advisor across Azure and AWS.</p>
+        </div>
+    </header>
+
+    <!-- Metric tiles -->
+    <div class="metrics">
+        <div class="metric">
+            <div class="value">8+</div>
+            <div class="label">Years in data science &amp; AI</div>
+        </div>
+        <div class="metric">
+            <div class="value">70+</div>
+            <div class="label">Clients in presales engagements</div>
+        </div>
+        <div class="metric">
+            <div class="value">7</div>
+            <div class="label">Data scientists led</div>
+        </div>
+        <div class="metric">
+            <div class="value">13</div>
+            <div class="label">Conference talks &amp; keynotes</div>
         </div>
     </div>
 
     <!-- About -->
-    <div id="about" class="about">
-        <div class="container">
-            <div class="service-head one text-center">
-                <h3><span>ABOUT ME</span></h3>
-                <span class="border one"></span>
-            </div>
-            <div class="row" style="padding: 30px 0;">
-                <div class="col-md-8 col-md-offset-2">
-                    <p style="font-size: 16px; line-height: 1.8;">
-                        With over 8 years of experience in data science and AI consulting, I specialize in building end-to-end data solutions — from requirement gathering and architecture design to implementation and deployment. I've worked with clients ranging from startups to large enterprises like BMW, Klüber, Daimler, and Rational.
-                    </p>
-                    <p style="font-size: 16px; line-height: 1.8;">
-                        My approach combines technical depth with business understanding: I believe in starting with dialogue, choosing practical solutions over hype, defining measurable value, and building systems that adapt to change.
-                    </p>
-                    <p style="font-size: 16px; line-height: 1.8;">
-                        <strong>Key achievements:</strong><br>
-                        • Data Science platform development inclusive use cases from POC build-up to operations with active use cases for a worldwide corporation<br>
-                        • Presales experience with 70+ clients<br>
-                        • Led teams of up to 7 data scientists<br>
-                        • Multiple certifications including Databricks Solution Architect Champion, Databricks Certified Associate ML Practitioner, and Professional Scrum Master I
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
+    <section id="about">
+        <p class="section-kicker">About</p>
+        <h2>Technical depth, business understanding.</h2>
+        <p style="color: var(--text-muted); max-width: 720px; margin-bottom: 16px;">
+            I specialize in building end-to-end data solutions — from requirement gathering and architecture design to implementation and operation. My current focus is leading a data mining team covering classical ML, AI governance, time series analysis and predictive maintenance, while driving an on-premise platform migration into the Azure cloud.
+        </p>
+        <p style="color: var(--text-muted); max-width: 720px;">
+            Flagship engagement: data science platform development including use cases from POC build-up to operations, with active use cases in production for a worldwide corporation.
+        </p>
+    </section>
 
-    <!-- Skills -->
-    <div id="skills" class="new-section">
-        <div class="container">
-            <div class="service-head text-center">
-                <h3><span>TECHNICAL SKILLS</span></h3>
-                <span class="border one"></span>
+    <!-- Principles -->
+    <section id="principles">
+        <p class="section-kicker">How I work</p>
+        <h2>Core principles</h2>
+        <div class="principles">
+            <div class="principle">
+                <h3><span>01</span>Dialog</h3>
+                <p>Starting with the dialogue helps to identify immediate needs. Keeping it up and broadening the exchange reveals mid and long term opportunities and leads to deeper business understanding and higher business value in return.</p>
             </div>
-            <div class="row" style="padding: 30px 0;">
-                <div class="col-md-4">
-                    <h4>Cloud Platforms</h4>
-                    <span class="skill-badge cloud">Azure</span>
-                    <span class="skill-badge cloud">AWS</span>
-                    <span class="skill-badge cloud">Databricks</span>
-                    <span class="skill-badge cloud">Azure IoT Hub</span>
-                    <span class="skill-badge cloud">Azure Event Hub</span>
-                </div>
-                <div class="col-md-4">
-                    <h4>Machine Learning & AI</h4>
-                    <span class="skill-badge ml">TensorFlow</span>
-                    <span class="skill-badge ml">Keras</span>
-                    <span class="skill-badge ml">Scikit-Learn</span>
-                    <span class="skill-badge ml">spaCy</span>
-                    <span class="skill-badge ml">NLTK</span>
-                    <span class="skill-badge ml">Hugging Face</span>
-                    <span class="skill-badge ml">XGBoost</span>
-                    <span class="skill-badge ml">RAPIDS</span>
-                    <span class="skill-badge ml">PyOD</span>
-                </div>
-                <div class="col-md-4">
-                    <h4>Data & Databases</h4>
-                    <span class="skill-badge db">PostgreSQL</span>
-                    <span class="skill-badge db">Apache Spark</span>
-                    <span class="skill-badge db">Apache Kafka</span>
-                    <span class="skill-badge db">Apache Airflow</span>
-                    <span class="skill-badge db">Trino</span>
-                    <span class="skill-badge db">Minio</span>
-                </div>
-                <div class="col-md-4">
-                    <h4>DevOps & Tools</h4>
-                    <span class="skill-badge tools">Docker</span>
-                    <span class="skill-badge tools">GitLab</span>
-                    <span class="skill-badge tools">Ansible</span>
-                    <span class="skill-badge tools">Jenkins</span>
-                    <span class="skill-badge tools">MLflow</span>
-                    <span class="skill-badge tools">Grafana</span>
-                    <span class="skill-badge tools">Prometheus</span>
-                    <span class="skill-badge tools">JupyterHub</span>
-                </div>
-                <div class="col-md-4">
-                    <h4>Programming Languages</h4>
-                    <span class="skill-badge">Python</span>
-                    <span class="skill-badge">Bash</span>
-                    <span class="skill-badge">Scala</span>
-                    <span class="skill-badge">R</span>
-                </div>
-                <div class="col-md-4">
-                    <h4>Visualization & BI</h4>
-                    <span class="skill-badge tools">Apache Superset</span>
-                    <span class="skill-badge tools">Plotly</span>
-                    <span class="skill-badge tools">Bokeh</span>
-                    <span class="skill-badge tools">Matplotlib</span>
-                    <span class="skill-badge tools">Shiny</span>
-                </div>
+            <div class="principle">
+                <h3><span>02</span>Practical</h3>
+                <p>Opt for the best fitting solution for the client rather than the latest technology hype. A solution that is as adaptable as needed with minimal complexity works robust and reliable in day-to-day business.</p>
+            </div>
+            <div class="principle">
+                <h3><span>03</span>Value</h3>
+                <p>Define with the client what would be valuable and how to measure it. Tasks and metrics derive the path for the data journey; ongoing dialogue keeps it on track and addresses obstacles early.</p>
+            </div>
+            <div class="principle">
+                <h3><span>04</span>Adapt</h3>
+                <p>Business changes innovatively, so solutions must adapt. Data-driven solutions need to be aware of changes and have the ability to work with feedback.</p>
             </div>
         </div>
-    </div>
+    </section>
 
     <!-- Projects -->
-    <div id="projects" class="new-section">
-        <div class="container">
-            <div class="service-head text-center">
-                <h3><span>KEY PROJECTS</span></h3>
-                <span class="border one"></span>
-            </div>
-            <div class="row" style="padding: 30px 0;">
-                <div class="col-md-6">
-                    <div class="project-card">
-                        <h4>KADABRA – On-Prem Data Science Platform</h4>
-                        <p><strong>Period:</strong> 10/2021 – present | <strong>Role:</strong> Architect & Project Lead</p>
-                        <p>Built an on-premise data science FOSS platform for production optimization, minimizing costs for tribological investigations. Centralized and harmonized various OT and IT data sources under strict security requirements. Leading a team of 5, currently migrating to Azure Cloud.</p>
-                        <p class="tech"><strong>Technologies:</strong> Python, R/Shiny, VMWare, Ubuntu, Docker (rootless), Minio, Trino, Airflow, GitLab, JupyterHub, Nginx, Prometheus, Grafana, PostgreSQL, HashiCorp Vault, MLflow</p>
-                    </div>
+    <section id="projects">
+        <p class="section-kicker">Selected work</p>
+        <h2>Key projects</h2>
+        <div class="projects">
+            <article class="project">
+                <div class="project-meta">
+                    <span class="role">Architect &amp; Project Lead</span>
+                    <span>10/2021 – present</span>
                 </div>
-                <div class="col-md-6">
-                    <div class="project-card">
-                        <h4>PREDIMA – Predictive Maintenance Solution</h4>
-                        <p><strong>Period:</strong> 03/2021 – 11/2023 | <strong>Role:</strong> Data Scientist, Architect & Project Lead</p>
-                        <p>Built a multi-tenant hybrid predictive maintenance solution for multiple sites in Germany and Austria following DevOps best practices. Managed a team of 6 with Scrum framework.</p>
-                        <p class="tech"><strong>Technologies:</strong> Python, Databricks, Azure IoT Hub, Azure Event Hub, Azure DevOps, Splunk</p>
-                    </div>
+                <h3>KADABRA — On-Prem Data Science Platform</h3>
+                <p>Built an on-premise FOSS data science platform for production optimization, minimizing costs of tribological investigations. Centralized and harmonized OT and IT data sources under strict security requirements. Leading a team of 5; platform and use cases currently migrating to Azure.</p>
+                <div class="tags">
+                    <span class="tag">Python</span><span class="tag">R / Shiny</span><span class="tag">Docker</span><span class="tag">Trino</span><span class="tag">Airflow</span><span class="tag">GitLab CI</span><span class="tag">JupyterHub</span><span class="tag">MLflow</span><span class="tag">Vault</span>
                 </div>
-                <div class="col-md-6">
-                    <div class="project-card">
-                        <h4>PNR – Real-time Passenger Data Processing</h4>
-                        <p><strong>Period:</strong> 06/2018 – 07/2019 | <strong>Role:</strong> Platform Engineer & Operations</p>
-                        <p>Built and operated a big data solution for real-time processing of passenger data. Main responsibility for SELinux, Kafka, and Cassandra support.</p>
-                        <p class="tech"><strong>Technologies:</strong> SELinux, Docker, Bash, Ansible, RHEL, Kafka, Cassandra, GitLab, Jenkins, Python</p>
-                    </div>
+            </article>
+            <article class="project">
+                <div class="project-meta">
+                    <span class="role">Data Scientist, Architect &amp; Project Lead</span>
+                    <span>03/2021 – 11/2023</span>
                 </div>
-                <div class="col-md-6">
-                    <div class="project-card">
-                        <h4>Delta Lake & IoT Integration</h4>
-                        <p><strong>Period:</strong> 07/2021 – 11/2021 | <strong>Role:</strong> Data Scientist</p>
-                        <p>Architected and built a Delta Lake in Azure using Databricks. Integrated IoT data sources from end devices and on-premise data sources. Analyzed failure cases and customer inquiries using modern data mining methods.</p>
-                        <p class="tech"><strong>Technologies:</strong> Azure, Databricks, Spark, Plotly, Bokeh, Scikit-Learn, TensorFlow, HDB-Scan, MLflow</p>
-                    </div>
+                <h3>PREDIMA — Multi-Site Predictive Maintenance</h3>
+                <p>Multi-tenant hybrid predictive maintenance solution for multiple sites in Germany and Austria, built to DevOps best practices for maintenance staff and line operators. Managed a team of 6 with a Scrum framework.</p>
+                <div class="tags">
+                    <span class="tag">Databricks</span><span class="tag">Azure IoT Hub</span><span class="tag">Event Hub</span><span class="tag">Azure DevOps</span><span class="tag">Splunk</span>
                 </div>
-                <div class="col-md-6">
-                    <div class="project-card">
-                        <h4>Data Mining Team Lead</h4>
-                        <p><strong>Period:</strong> 04/2022 – present | <strong>Role:</strong> Team Lead</p>
-                        <p>Leading a team of 7 focused on classical ML, AI Governance, Time Series Analysis, and Predictive Maintenance. Managing presales, coordinating cross-selling initiatives (Elastic, Splunk), and building know-how in Autoencoders, Watsonx, and EU AI Act.</p>
-                    </div>
+            </article>
+            <article class="project">
+                <div class="project-meta">
+                    <span class="role">Team Lead</span>
+                    <span>04/2022 – present</span>
                 </div>
-                <div class="col-md-6">
-                    <div class="project-card">
-                        <h4>Auto Immobilien Rating</h4>
-                        <p><strong>Period:</strong> 01/2018 – 03/2018 | <strong>Role:</strong> Data Scientist</p>
-                        <p>Developed and implemented deep learning strategies for extracting features from real estate images for price indication.</p>
-                        <p class="tech"><strong>Technologies:</strong> Keras, TensorFlow, Python, Docker, Git, PostgreSQL</p>
-                    </div>
+                <h3>Data Mining Team — AI Governance &amp; ML Practice</h3>
+                <p>Leading a team of 7 focused on classical ML, AI governance, time series analysis and predictive maintenance. Responsible for presales, cross-selling initiatives and building know-how in autoencoders, Watsonx and the EU AI Act.</p>
+                <div class="tags">
+                    <span class="tag">Leadership</span><span class="tag">AI Governance</span><span class="tag">EU AI Act</span><span class="tag">Presales</span>
                 </div>
-            </div>
+            </article>
+            <article class="project">
+                <div class="project-meta">
+                    <span class="role">Data Scientist</span>
+                    <span>07/2021 – 11/2021</span>
+                </div>
+                <h3>Delta Lake &amp; IoT Integration</h3>
+                <p>Architected a Delta Lake in Azure using Databricks, integrated IoT data sources from end devices and on-premise systems, and analyzed failure cases and customer inquiries with modern data mining methods.</p>
+                <div class="tags">
+                    <span class="tag">Azure</span><span class="tag">Databricks</span><span class="tag">Spark</span><span class="tag">Scikit-Learn</span><span class="tag">TensorFlow</span><span class="tag">MLflow</span>
+                </div>
+            </article>
+            <article class="project">
+                <div class="project-meta">
+                    <span class="role">Platform Engineer &amp; Operations</span>
+                    <span>06/2018 – 07/2019</span>
+                </div>
+                <h3>PNR — Real-Time Passenger Data Processing</h3>
+                <p>Built and operated a big data solution for real-time processing of passenger data. Main responsibility for SELinux, Kafka and Cassandra support.</p>
+                <div class="tags">
+                    <span class="tag">Kafka</span><span class="tag">Cassandra</span><span class="tag">SELinux</span><span class="tag">Ansible</span><span class="tag">Jenkins</span>
+                </div>
+            </article>
+            <article class="project">
+                <div class="project-meta">
+                    <span class="role">Data Scientist</span>
+                    <span>01/2018 – 03/2018</span>
+                </div>
+                <h3>Auto Immobilien Rating</h3>
+                <p>Deep learning strategies for extracting features from real estate images to indicate property prices.</p>
+                <div class="tags">
+                    <span class="tag">Keras</span><span class="tag">TensorFlow</span><span class="tag">Docker</span><span class="tag">PostgreSQL</span>
+                </div>
+            </article>
         </div>
-    </div>
+    </section>
 
-    <!-- Certifications -->
-    <div id="certifications" class="new-section">
-        <div class="container">
-            <div class="service-head text-center">
-                <h3><span>CERTIFICATIONS & EDUCATION</span></h3>
-                <span class="border one"></span>
+    <!-- Skills -->
+    <section id="skills">
+        <p class="section-kicker">Capabilities</p>
+        <h2>Technical skills</h2>
+        <div class="skills-grid">
+            <div class="skill-group">
+                <h3>Cloud Platforms</h3>
+                <div class="tags"><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Databricks</span><span class="tag">Azure IoT Hub</span><span class="tag">Event Hub</span></div>
             </div>
-            <div class="row" style="padding: 30px 0;">
-                <div class="col-md-6">
-                    <div class="cert-card">
-                        <h5>Databricks Solution Architect Champion</h5>
-                        <p>Advanced certification for designing and implementing Databricks solutions at scale.</p>
-                    </div>
-                    <div class="cert-card">
-                        <h5>Databricks Certified Associate ML Practitioner</h5>
-                        <p>Certification for machine learning practitioners using Databricks.</p>
-                    </div>
-                    <div class="cert-card">
-                        <h5>Professional Scrum Master I (PSM I)</h5>
-                        <p>Certified Scrum Master for agile project management.</p>
-                    </div>
-                    <div class="cert-card">
-                        <h5>Databricks Tech Champion</h5>
-                        <p>Internal recognition for Databricks expertise.</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="cert-card">
-                        <h5>Azure Databricks Core</h5>
-                        <p>Training on core Databricks concepts for Azure.</p>
-                    </div>
-                    <div class="cert-card">
-                        <h5>Astronomer Certification for Airflow Fundamentals</h5>
-                        <p>Certification for Apache Airflow workflow orchestration.</p>
-                    </div>
-                    <div class="cert-card">
-                        <h5>Dataiku Level 1</h5>
-                        <p>Training on Dataiku visual AI platform.</p>
-                    </div>
-                    <div class="cert-card">
-                        <h5>DataCamp Data Science Career Track</h5>
-                        <p>Comprehensive data science training program.</p>
-                    </div>
-                </div>
+            <div class="skill-group">
+                <h3>Machine Learning &amp; AI</h3>
+                <div class="tags"><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">Scikit-Learn</span><span class="tag">spaCy</span><span class="tag">Hugging Face</span><span class="tag">XGBoost</span><span class="tag">RAPIDS</span><span class="tag">PyOD</span></div>
+            </div>
+            <div class="skill-group">
+                <h3>Data &amp; Databases</h3>
+                <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Spark</span><span class="tag">Kafka</span><span class="tag">Airflow</span><span class="tag">Trino</span><span class="tag">Minio</span></div>
+            </div>
+            <div class="skill-group">
+                <h3>DevOps &amp; Tools</h3>
+                <div class="tags"><span class="tag">Docker</span><span class="tag">GitLab</span><span class="tag">Ansible</span><span class="tag">Jenkins</span><span class="tag">MLflow</span><span class="tag">Grafana</span><span class="tag">Prometheus</span><span class="tag">JupyterHub</span></div>
+            </div>
+            <div class="skill-group">
+                <h3>Programming Languages</h3>
+                <div class="tags"><span class="tag">Python</span><span class="tag">Bash</span><span class="tag">Scala</span><span class="tag">R</span></div>
+            </div>
+            <div class="skill-group">
+                <h3>Visualization &amp; BI</h3>
+                <div class="tags"><span class="tag">Superset</span><span class="tag">Plotly</span><span class="tag">Bokeh</span><span class="tag">Matplotlib</span><span class="tag">Shiny</span></div>
             </div>
         </div>
-    </div>
+        <h2 style="margin-top: 56px;">Certifications &amp; education</h2>
+        <div class="certs">
+            <div class="cert"><i class="fa fa-certificate"></i>Databricks Solution Architect Champion</div>
+            <div class="cert"><i class="fa fa-certificate"></i>Databricks Certified Associate ML Practitioner</div>
+            <div class="cert"><i class="fa fa-certificate"></i>Professional Scrum Master I (PSM I)</div>
+            <div class="cert"><i class="fa fa-certificate"></i>Databricks Tech Champion</div>
+            <div class="cert"><i class="fa fa-certificate"></i>Azure Databricks Core</div>
+            <div class="cert"><i class="fa fa-certificate"></i>Astronomer Airflow Fundamentals</div>
+            <div class="cert"><i class="fa fa-certificate"></i>Dataiku Level 1</div>
+            <div class="cert"><i class="fa fa-certificate"></i>DataCamp Data Science Career Track</div>
+        </div>
+    </section>
 
     <!-- Talks -->
-    <div id="talks" class="new-section">
-        <div class="container">
-            <div class="service-head text-center">
-                <h3><span>TALKS & PUBLICATIONS</span></h3>
-                <span class="border one"></span>
-            </div>
-            <div class="row" style="padding: 30px 0;">
-                <div class="col-md-12">
-                    <ul class="talk-list">
-                        <li><strong>2026: Elastic On Tour</strong> – KI Assistenten zur Lösung von Business Problemen</li>
-                        <li><strong>2026: Blue Carpet</strong> – Vom Startsignal bis zur Zielflagge: Strategie und Rules im KI-Rennen</li>
-                        <li><strong>2025: Big Data & AI World</strong> – AI Hype: Potpourri der Möglichkeiten anhand umgesetzter Projekte</li>
-                        <li><strong>2025: KI Ready – KI in the City</strong> – Wie durch geschickten Einsatz von KI Wiesbaden ein Problem löste</li>
-                        <li><strong>2025: Microsoft Solution Days</strong> – Den Kaffee kocht heute der Copilot / AI im Business</li>
-                        <li><strong>2024: Microsoft Solution Days</strong> – AI Demystified & AI Lifecycle Management (MLOps on Azure)</li>
-                        <li><strong>2024: FLI</strong> – KI in der Praxis: Approach, Stolpersteine, Best Practices</li>
-                        <li><strong>2024: Falk IT</strong> – Keynote</li>
-                        <li><strong>2021: Rock Your Data</strong> – Predictive Maintenance und KI in der Fertigung</li>
-                        <li><strong>2019: Rock Your Data</strong> – Veranstaltungsmoderation</li>
-                        <li><strong>2014: arXiv</strong> – <a href="https://arxiv.org/abs/1412.4603">Log-concavity of the overpartition function</a> (Mathematik)</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
+    <section id="talks">
+        <p class="section-kicker">Public voice</p>
+        <h2>Talks &amp; publications</h2>
+        <ul class="talks">
+            <li><span class="year">2026</span><div><div class="title">KI Assistenten zur Lösung von Business Problemen</div><div class="venue">Elastic On Tour</div></div></li>
+            <li><span class="year">2026</span><div><div class="title">Vom Startsignal bis zur Zielflagge — Strategie und Rules im KI-Rennen</div><div class="venue">Blue Carpet</div></div></li>
+            <li><span class="year">2025</span><div><div class="title">AI Hype — Potpourri der Möglichkeiten anhand umgesetzter Projekte</div><div class="venue">Big Data &amp; AI World</div></div></li>
+            <li><span class="year">2025</span><div><div class="title">KI in the City — Wie geschickter KI-Einsatz Wiesbaden ein Problem löste</div><div class="venue">KI Ready</div></div></li>
+            <li><span class="year">2025</span><div><div class="title">Den Kaffee kocht heute der Copilot / AI im Business</div><div class="venue">Microsoft Solution Days</div></div></li>
+            <li><span class="year">2024</span><div><div class="title">AI Demystified &amp; AI Lifecycle Management (MLOps on Azure)</div><div class="venue">Microsoft Solution Days</div></div></li>
+            <li><span class="year">2024</span><div><div class="title">KI in der Praxis — Approach, Stolpersteine, Best Practices</div><div class="venue">FLI</div></div></li>
+            <li><span class="year">2024</span><div><div class="title">Keynote</div><div class="venue">Falk IT</div></div></li>
+            <li><span class="year">2021</span><div><div class="title">Predictive Maintenance und KI in der Fertigung</div><div class="venue">Rock Your Data</div></div></li>
+            <li><span class="year">2019</span><div><div class="title">Veranstaltungsmoderation</div><div class="venue">Rock Your Data</div></div></li>
+            <li><span class="year">2014</span><div><div class="title"><a href="https://arxiv.org/abs/1412.4603">Log-concavity of the overpartition function</a></div><div class="venue">arXiv (mathematics)</div></div></li>
+        </ul>
+    </section>
 
     <!-- Recommendations -->
-    <div id="recommendations" class="new-section">
-        <div class="container">
-            <div class="service-head text-center">
-                <h3><span>RECOMMENDATIONS</span></h3>
-                <span class="border one"></span>
+    <section id="recommendations">
+        <p class="section-kicker">What colleagues say</p>
+        <h2>Recommendations</h2>
+        <div class="recs">
+            <div class="rec">
+                <blockquote>"Benjamin durchdringt komplexe Zusammenhänge mit einer beeindruckenden Weitsicht und schafft es gleichzeitig, Kunden so abzuholen, dass sie sich jederzeit verstanden fühlen."</blockquote>
+                <div class="who"><strong>Lisa Fischer</strong><span>Team Lead Data Science Cloud</span></div>
             </div>
-            <div class="row" style="padding: 30px 0;">
-                <div class="col-md-4">
-                    <div class="recommendation-card">
-                        <p>"Benjamin durchdringt komplexe Zusammenhänge mit einer beeindruckenden Weitsicht und schafft es gleichzeitig, Kunden so abzuholen, dass sie sich jederzeit verstanden fühlen. Dabei ist Benjamins ehrliche Begeisterung für die Inhalte absolut ansteckend."</p>
-                        <p class="author">— Lisa Fischer, Team Lead Data Science Cloud</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="recommendation-card">
-                        <p>"Seine ruhige, strukturierte Art sowie seine hohe Zuverlässigkeit werden von unseren Kunden geschätzt. Für einen unserer langjährigen Kunden ist er seit Jahren ein anerkannter Trusted Advisor im Bereich Data Science and Big Data."</p>
-                        <p class="author">— Nisha Stolzenberg, Vertrieb</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="recommendation-card">
-                        <p>"Seine fachliche Kompetenz sorgte insbesondere in PreSales-Gesprächen mit Neukunden für eine zielgruppenorientierte Beratung und ermöglichte zahlreiche, gewinnbringende Kundenprojekte."</p>
-                        <p class="author">— Christina David, Teamleitung KI-Consulting</p>
-                    </div>
-                </div>
+            <div class="rec">
+                <blockquote>"Für einen unserer langjährigen Kunden ist er seit Jahren ein anerkannter Trusted Advisor im Bereich Data Science and Big Data."</blockquote>
+                <div class="who"><strong>Nisha Stolzenberg</strong><span>Vertrieb</span></div>
+            </div>
+            <div class="rec">
+                <blockquote>"Seine fachliche Kompetenz sorgte insbesondere in PreSales-Gesprächen mit Neukunden für eine zielgruppenorientierte Beratung."</blockquote>
+                <div class="who"><strong>Christina David</strong><span>Teamleitung KI-Consulting</span></div>
             </div>
         </div>
-    </div>
+    </section>
 
-    <!-- Links / Footer -->
-    <div class="footer" id="links">
-        <div class="container">
-            <div class="service-head one text-center">
-                <h3><span>CONNECT</span></h3>
-                <span class="border two"></span>
-            </div>
-            <ul class="social-icons two">
-                <li><a href="https://www.linkedin.com/in/ben-engel-91a9741a6" class="fa fa-linkedin fa-lg" aria-hidden="true"></a></li>
-                <li><a href="https://www.xing.com/profile/Benjamin_Engel19" class="fa fa-xing fa-lg" aria-hidden="true"></a></li>
-                <li><a href="https://arxiv.org/find/math/1/au:+Engel_B/0/1/0/all/0/1" class="fa fa-book fa-lg" aria-hidden="true"></a></li>
-                <li><a href="https://gitlab.com/engel.benjamin" class="fa fa-gitlab fa-lg" aria-hidden="true"></a></li>
-                <li><a href="https://github.com/benjaminengel" class="fa fa-github fa-lg" aria-hidden="true"></a></li>
-            </ul>
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="social">
+            <a href="https://www.linkedin.com/in/ben-engel-91a9741a6" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+            <a href="https://www.xing.com/profile/Benjamin_Engel19" aria-label="Xing"><i class="fa fa-xing"></i></a>
+            <a href="https://arxiv.org/find/math/1/au:+Engel_B/0/1/0/all/0/1" aria-label="arXiv"><i class="fa fa-book"></i></a>
+            <a href="https://gitlab.com/engel.benjamin" aria-label="GitLab"><i class="fa fa-gitlab"></i></a>
+            <a href="https://github.com/benjaminengel" aria-label="GitHub"><i class="fa fa-github"></i></a>
         </div>
-        <center>
-            <div class="copy_right">
-                <p class="copy_right">© 2024 Benjamin Engel. All rights reserved.</p>
-            </div>
-        </center>
-    </div>
+        <p class="copyright">© 2026 Benjamin Engel. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
