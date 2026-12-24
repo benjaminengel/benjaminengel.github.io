@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="favicon.png" type="image/x-png" />
-    <title>Benjamin Engel — Data Science Leader & AI Architect</title>
-    <meta name="description" content="Benjamin Engel: Data Science leader and AI architect. 8+ years building production ML platforms, MLOps and predictive maintenance for global enterprises on Azure and AWS.">
-    <meta name="keywords" content="Data Science, AI, Machine Learning, MLOps, Team Lead, Databricks, Azure, Cloud, Consulting" />
+    <title>Benjamin Engel — Data Science Leader · Solution Architect · Trusted Advisor</title>
+    <meta name="description" content="Benjamin Engel: Data science leader and solution architect with 8+ years delivering production ML platforms, governance and predictive maintenance for global enterprises on Azure and AWS.">
+    <meta name="keywords" content="Data Science, Solution Architecture, Leadership, AI Governance, MLOps, Databricks, Azure, AWS, Consulting" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
@@ -19,8 +19,8 @@
             --border: #2b3444;
             --text: #e6edf3;
             --text-muted: #9aa7b5;
-            --accent: #2dd4bf;
-            --accent-2: #d4a94e;
+            --accent: #2dd4bf;       /* teal — data science & architecture */
+            --accent-2: #d4a94e;     /* gold — leadership */
             --max-width: 1080px;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -30,7 +30,6 @@
             background: var(--bg);
             color: var(--text);
             line-height: 1.6;
-            font-weight: 400;
         }
         a { color: var(--accent); text-decoration: none; }
         a:hover { text-decoration: underline; }
@@ -52,10 +51,9 @@
             font-size: 1.15rem; font-weight: 700; color: var(--text);
         }
         .nav-logo span { color: var(--accent); }
-        .nav-links { display: flex; gap: 28px; list-style: none; }
+        .nav-links { display: flex; gap: 26px; list-style: none; }
         .nav-links a {
             color: var(--text-muted); font-size: 0.9rem; font-weight: 500;
-            transition: color .2s;
         }
         .nav-links a:hover { color: var(--text); text-decoration: none; }
         .nav-toggle { display: none; background: none; border: none; color: var(--text); font-size: 1.4rem; cursor: pointer; }
@@ -64,50 +62,52 @@
         .hero {
             position: relative;
             background:
-                linear-gradient(100deg, rgba(13,17,23,0.92) 40%, rgba(13,17,23,0.35) 100%),
+                linear-gradient(100deg, rgba(13,17,23,0.93) 42%, rgba(13,17,23,0.4) 100%),
                 url('https://media.canva.com/v2/image-resize/format:PNG/height:768/quality:100/uri:ifs%3A%2F%2FM%2F88c680cf-d6f0-4da3-b243-30eccb0ce62f/watermark:F/width:1360?csig=AAAAAAAAAAAAAAAAAAAAANO_WHJfjASkQrbDKWoUSklf10LHNk1ZJ_IiktIcpra3&exp=1798163213&nc=T&osig=AAAAAAAAAAAAAAAAAAAAAM8szFFJomnLQ5oH4RDrmPdxB3EBvFgMRobg9gsgtg82&signer=media-rpc&token=AAIAAU0AJDg4YzY4MGNmLWQ2ZjAtNGRhMy1iMjQzLTMwZWNjYjBjZTYyZgAAAAABoqrhKsgssTOBc5dqhlFQdFm9eRlEqTG4X2F4pKmY0PGhks6RRA&x-canva-quality=thumbnail') center right / cover no-repeat;
             border-bottom: 1px solid var(--border);
         }
-        .hero-inner {
-            max-width: var(--max-width); margin: 0 auto;
-            padding: 96px 24px 80px;
-        }
+        .hero-inner { max-width: var(--max-width); margin: 0 auto; padding: 96px 24px 88px; }
         .hero-kicker {
             color: var(--accent); font-size: 0.85rem; font-weight: 600;
-            letter-spacing: 0.12em; text-transform: uppercase;
-            margin-bottom: 16px;
+            letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 18px;
         }
         .hero h1 {
             font-family: 'Fraunces', serif;
-            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-size: clamp(2.2rem, 5vw, 3.4rem);
             font-weight: 700; line-height: 1.15;
-            max-width: 640px; margin-bottom: 20px;
+            max-width: 680px; margin-bottom: 20px;
         }
         .hero h1 em { font-style: normal; color: var(--accent); }
-        .hero p {
-            max-width: 560px; color: var(--text-muted);
-            font-size: 1.05rem; margin-bottom: 32px;
+        .hero h1 strong { font-weight: 700; color: var(--accent-2); }
+        .hero p { max-width: 560px; color: var(--text-muted); font-size: 1.05rem; margin-bottom: 28px; }
+        .pillars { display: flex; gap: 12px; flex-wrap: wrap; }
+        .pillar {
+            font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em;
+            padding: 7px 14px; border-radius: 20px;
+            border: 1px solid var(--border);
         }
+        .pillar.ds { color: var(--accent); border-color: rgba(45,212,191,0.4); }
+        .pillar.arch { color: var(--text); border-color: rgba(230,237,243,0.35); }
+        .pillar.lead { color: var(--accent-2); border-color: rgba(212,169,78,0.45); }
 
         /* ---------- Metric tiles ---------- */
         .metrics {
-            display: grid; grid-template-columns: repeat(4, 1fr);
+            display: grid; grid-template-columns: repeat(5, 1fr);
             gap: 16px; max-width: var(--max-width);
-            margin: -44px auto 0; padding: 0 24px;
+            margin: -46px auto 0; padding: 0 24px;
             position: relative; z-index: 5;
         }
         .metric {
             background: var(--surface);
             border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 20px 18px;
-            text-align: left;
+            border-radius: 10px; padding: 20px 18px;
         }
+        .metric.lead .value { color: var(--accent-2); }
         .metric .value {
             font-family: 'Fraunces', serif;
-            font-size: 1.7rem; font-weight: 700; color: var(--accent);
+            font-size: 1.55rem; font-weight: 700; color: var(--accent);
         }
-        .metric .label { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+        .metric .label { font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; }
 
         /* ---------- Sections ---------- */
         section { max-width: var(--max-width); margin: 0 auto; padding: 72px 24px; }
@@ -115,20 +115,34 @@
             color: var(--accent-2); font-size: 0.8rem; font-weight: 600;
             letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px;
         }
-        h2 {
-            font-family: 'Fraunces', serif;
-            font-size: 1.9rem; font-weight: 700; margin-bottom: 28px;
-        }
+        .section-kicker.teal { color: var(--accent); }
+        h2 { font-family: 'Fraunces', serif; font-size: 1.9rem; font-weight: 700; margin-bottom: 28px; }
+        .lead-in { color: var(--text-muted); max-width: 760px; margin-bottom: 26px; }
 
-        /* ---------- Principles ---------- */
-        .principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-        .principle {
+        /* ---------- Leadership ---------- */
+        .leadership-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .lead-card {
             background: var(--surface); border: 1px solid var(--border);
+            border-left: 3px solid var(--accent-2);
             border-radius: 10px; padding: 24px;
         }
-        .principle h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--text); }
-        .principle h3 span { color: var(--accent); margin-right: 8px; font-family: 'Fraunces', serif; }
-        .principle p { font-size: 0.92rem; color: var(--text-muted); }
+        .lead-card h3 { font-size: 1.05rem; margin-bottom: 10px; color: var(--accent-2); }
+        .lead-card p { font-size: 0.92rem; color: var(--text-muted); }
+
+        /* ---------- Solution Architecture ---------- */
+        .arch-band {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center;
+            background: var(--surface); border: 1px solid var(--border);
+            border-radius: 12px; padding: 28px; margin-bottom: 26px;
+        }
+        .arch-band img { width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+        .arch-points { list-style: none; }
+        .arch-points li {
+            display: flex; gap: 12px; align-items: baseline;
+            font-size: 0.95rem; color: var(--text-muted); margin-bottom: 14px;
+        }
+        .arch-points li i { color: var(--accent); flex-shrink: 0; }
+        .arch-points li strong { color: var(--text); }
 
         /* ---------- Projects ---------- */
         .projects { display: grid; gap: 18px; }
@@ -136,6 +150,7 @@
             background: var(--surface); border: 1px solid var(--border);
             border-radius: 10px; padding: 26px;
         }
+        .project.arch { border-left: 3px solid var(--accent); }
         .project-meta {
             display: flex; gap: 14px; flex-wrap: wrap;
             font-size: 0.78rem; color: var(--text-muted);
@@ -151,13 +166,24 @@
             border: 1px solid var(--border);
         }
 
+        /* ---------- Principles ---------- */
+        .principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+        .principle {
+            background: var(--surface); border: 1px solid var(--border);
+            border-left: 3px solid var(--accent-2);
+            border-radius: 10px; padding: 24px;
+        }
+        .principle h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--text); }
+        .principle h3 span { color: var(--accent-2); margin-right: 8px; font-family: 'Fraunces', serif; }
+        .principle p { font-size: 0.92rem; color: var(--text-muted); }
+
         /* ---------- Skills ---------- */
         .skills-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
         .skill-group h3 {
             font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em;
             color: var(--text-muted); margin-bottom: 12px;
         }
-        .skills-grid .tags .tag { font-size: 0.8rem; padding: 6px 12px; color: var(--text); }
+        .skills-grid .tag { font-size: 0.8rem; padding: 6px 12px; color: var(--text); }
 
         /* ---------- Certifications ---------- */
         .certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -172,8 +198,7 @@
         .talks { list-style: none; }
         .talks li {
             display: grid; grid-template-columns: 90px 1fr;
-            gap: 18px; padding: 16px 0;
-            border-bottom: 1px solid var(--border);
+            gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--border);
         }
         .talks .year { color: var(--accent-2); font-weight: 600; font-size: 0.9rem; }
         .talks .title { font-size: 0.95rem; }
@@ -191,10 +216,7 @@
         .rec .who span { color: var(--text-muted); }
 
         /* ---------- Footer ---------- */
-        footer {
-            border-top: 1px solid var(--border);
-            padding: 48px 24px; text-align: center;
-        }
+        footer { border-top: 1px solid var(--border); padding: 48px 24px; text-align: center; }
         .social { display: flex; justify-content: center; gap: 22px; margin-bottom: 20px; }
         .social a { color: var(--text-muted); font-size: 1.4rem; }
         .social a:hover { color: var(--accent); }
@@ -203,7 +225,7 @@
         /* ---------- Responsive ---------- */
         @media (max-width: 820px) {
             .metrics { grid-template-columns: repeat(2, 1fr); }
-            .principles, .skills-grid, .certs, .recs { grid-template-columns: 1fr; }
+            .leadership-grid, .principles, .skills-grid, .certs, .recs, .arch-band { grid-template-columns: 1fr; }
             .nav-links {
                 display: none; position: absolute; top: 60px; left: 0; right: 0;
                 flex-direction: column; background: var(--surface);
@@ -223,11 +245,12 @@
             <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#principles">Principles</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#architecture">Architecture</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#principles">Principles</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#talks">Talks</a></li>
-                <li><a href="#recommendations">Recommendations</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
@@ -236,66 +259,69 @@
     <!-- Hero -->
     <header class="hero">
         <div class="hero-inner">
-            <p class="hero-kicker">Data Science Leader &amp; AI Architect</p>
-            <h1>Turning data into <em>production value</em> — from POC to operations.</h1>
-            <p>8+ years building data science platforms and ML solutions for global enterprises in automotive, manufacturing, healthcare and insurance. Team lead, architect and trusted advisor across Azure and AWS.</p>
+            <p class="hero-kicker">Benjamin Engel</p>
+            <h1><em>Data Science</em> Leader &amp; <em>Solution Architect</em> — and the <strong>trusted advisor</strong> clients keep coming back to.</h1>
+            <p>8+ years delivering production ML platforms, AI governance and predictive maintenance for global enterprises — from POC build-up to operations, on Azure and AWS.</p>
+            <div class="pillars">
+                <span class="pillar ds">Data Science</span>
+                <span class="pillar arch">Solution Architecture</span>
+                <span class="pillar lead">Leadership</span>
+            </div>
         </div>
     </header>
 
     <!-- Metric tiles -->
     <div class="metrics">
-        <div class="metric">
-            <div class="value">8+</div>
-            <div class="label">Years in data science &amp; AI</div>
-        </div>
-        <div class="metric">
-            <div class="value">70+</div>
-            <div class="label">Clients in presales engagements</div>
-        </div>
-        <div class="metric">
-            <div class="value">7</div>
-            <div class="label">Data scientists led</div>
-        </div>
-        <div class="metric">
-            <div class="value">13</div>
-            <div class="label">Conference talks &amp; keynotes</div>
-        </div>
+        <div class="metric"><div class="value">8+</div><div class="label">Years in data science &amp; AI</div></div>
+        <div class="metric"><div class="value">70+</div><div class="label">Clients in presales engagements</div></div>
+        <div class="metric lead"><div class="value">355+</div><div class="label">Person-days for one global corporation</div></div>
+        <div class="metric lead"><div class="value">2020</div><div class="label">Trusted advisor for a flagship client since</div></div>
+        <div class="metric"><div class="value">7</div><div class="label">Data scientists led</div></div>
     </div>
 
     <!-- About -->
     <section id="about">
         <p class="section-kicker">About</p>
-        <h2>Technical depth, business understanding.</h2>
-        <p style="color: var(--text-muted); max-width: 720px; margin-bottom: 16px;">
-            I specialize in building end-to-end data solutions — from requirement gathering and architecture design to implementation and operation. My current focus is leading a data mining team covering classical ML, AI governance, time series analysis and predictive maintenance, while driving an on-premise platform migration into the Azure cloud.
-        </p>
-        <p style="color: var(--text-muted); max-width: 720px;">
-            Flagship engagement: data science platform development including use cases from POC build-up to operations, with active use cases in production for a worldwide corporation.
+        <h2>Technical depth, business understanding, lasting trust.</h2>
+        <p class="lead-in">
+            I bridge three roles that most profiles keep separate: hands-on <strong style="color:var(--text)">data science</strong>, end-to-end <strong style="color:var(--text)">solution architecture</strong>, and the <strong style="color:var(--text)">leadership</strong> that turns both into durable client value. Colleague and client feedback consistently names me as a trusted advisor — calm under pressure, reliable in delivery, and fluent in boardroom and code alike.
         </p>
     </section>
 
-    <!-- Principles -->
-    <section id="principles">
-        <p class="section-kicker">How I work</p>
-        <h2>Core principles</h2>
-        <div class="principles">
-            <div class="principle">
-                <h3><span>01</span>Dialog</h3>
-                <p>Starting with the dialogue helps to identify immediate needs. Keeping it up and broadening the exchange reveals mid and long term opportunities and leads to deeper business understanding and higher business value in return.</p>
+    <!-- Leadership -->
+    <section id="leadership">
+        <p class="section-kicker">Leadership</p>
+        <h2>Leading teams, clients and technical direction.</h2>
+        <div class="leadership-grid">
+            <div class="lead-card">
+                <h3>Team Leadership</h3>
+                <p>Leading a data mining team of 7 — covering classical ML, AI governance, time series analysis and predictive maintenance. Building a cooperative framework for a virtual team, mentoring working students and thesis authors, mediating conflicts, and supporting the sales organization.</p>
             </div>
-            <div class="principle">
-                <h3><span>02</span>Practical</h3>
-                <p>Opt for the best fitting solution for the client rather than the latest technology hype. A solution that is as adaptable as needed with minimal complexity works robust and reliable in day-to-day business.</p>
+            <div class="lead-card">
+                <h3>Trusted Advisor Relationships</h3>
+                <p>Recognized by clients as a trusted advisor for a flagship account since 2020 — accompanying them from a first open-source idea, through years of on-premise delivery, into the current cloud transformation. 355+ person-days commissioned; 70+ clients in presales engagements.</p>
             </div>
-            <div class="principle">
-                <h3><span>03</span>Value</h3>
-                <p>Define with the client what would be valuable and how to measure it. Tasks and metrics derive the path for the data journey; ongoing dialogue keeps it on track and addresses obstacles early.</p>
-            </div>
-            <div class="principle">
-                <h3><span>04</span>Adapt</h3>
-                <p>Business changes innovatively, so solutions must adapt. Data-driven solutions need to be aware of changes and have the ability to work with feedback.</p>
+            <div class="lead-card">
+                <h3>Technical Direction &amp; Enablement</h3>
+                <p>Coordinating company-wide Databricks enablement to reach partner level; building cross-selling know-how in Elastic, Splunk, autoencoders, Watsonx and the EU AI Act; participating in architecture workshops and cross-domain working groups.</p>
             </div>
         </div>
+    </section>
+
+    <!-- Solution Architecture -->
+    <section id="architecture">
+        <p class="section-kicker teal">Solution Architecture</p>
+        <h2>Architecting platforms that survive the move to production.</h2>
+        <div class="arch-band">
+            <img src="https://media.canva.com/v2/image-resize/format:PNG/height:768/quality:100/uri:ifs%3A%2F%2FM%2F8da7d485-408e-4149-b822-7c412d026b6c/watermark:F/width:1360?csig=AAAAAAAAAAAAAAAAAAAAAFzdthP37c5089dAwR_p5IGxaCKFtWDF8WVibHyWZfCO&exp=1798165058&nc=T&osig=AAAAAAAAAAAAAAAAAAAAAFuMpea4jB8THbuuZ45aH033Ll1ICwXmp387Vj6vMi0r&signer=media-rpc&token=AAIAAU0AJDhkYTdkNDg1LTQwOGUtNDE0OS1iODIyLTdjNDEyZDAyNmI2YwAAAAABoqr9UdB2N-ZYkvE4mzJXITOESWYHZTi6SrQAfH9kJYZYXfrt6A&x-canva-quality=thumbnail" alt="Layered data platform architecture: ingestion, processing, and production layers connected by flow lines">
+            <ul class="arch-points">
+                <li><i class="fa fa-sitemap"></i><span><strong>End-to-end ownership</strong> — from requirement gathering and architecture design through implementation to operation.</span></li>
+                <li><i class="fa fa-cubes"></i><span><strong>Hybrid &amp; multi-tenant platforms</strong> — on-premise FOSS stacks and Azure cloud, designed to migrate as businesses change.</span></li>
+                <li><i class="fa fa-shield"></i><span><strong>Security &amp; governance by design</strong> — strict OT/IT segregation, vault-based secrets, AI governance incl. EU AI Act readiness.</span></li>
+                <li><i class="fa fa-chart-line"></i><span><strong>Value-driven metrics</strong> — every architecture defines what is valuable and how to measure it before building.</span></li>
+            </ul>
+        </div>
+        <p class="lead-in">Representative architecture work: the KADABRA on-premise platform, the multi-site PREDIMA solution for BMW, and the Azure Delta Lake &amp; IoT integration — detailed in the project section below.</p>
     </section>
 
     <!-- Projects -->
@@ -303,7 +329,7 @@
         <p class="section-kicker">Selected work</p>
         <h2>Key projects</h2>
         <div class="projects">
-            <article class="project">
+            <article class="project arch">
                 <div class="project-meta">
                     <span class="role">Architect &amp; Project Lead</span>
                     <span>10/2021 – present</span>
@@ -314,7 +340,7 @@
                     <span class="tag">Python</span><span class="tag">R / Shiny</span><span class="tag">Docker</span><span class="tag">Trino</span><span class="tag">Airflow</span><span class="tag">GitLab CI</span><span class="tag">JupyterHub</span><span class="tag">MLflow</span><span class="tag">Vault</span>
                 </div>
             </article>
-            <article class="project">
+            <article class="project arch">
                 <div class="project-meta">
                     <span class="role">Data Scientist, Architect &amp; Project Lead</span>
                     <span>03/2021 – 11/2023</span>
@@ -336,7 +362,7 @@
                     <span class="tag">Leadership</span><span class="tag">AI Governance</span><span class="tag">EU AI Act</span><span class="tag">Presales</span>
                 </div>
             </article>
-            <article class="project">
+            <article class="project arch">
                 <div class="project-meta">
                     <span class="role">Data Scientist</span>
                     <span>07/2021 – 11/2021</span>
@@ -372,9 +398,33 @@
         </div>
     </section>
 
+    <!-- Principles -->
+    <section id="principles">
+        <p class="section-kicker">Leadership philosophy</p>
+        <h2>Core principles</h2>
+        <div class="principles">
+            <div class="principle">
+                <h3><span>01</span>Dialog</h3>
+                <p>Starting with the dialogue helps to identify immediate needs. Keeping it up and broadening the exchange reveals mid and long term opportunities and leads to deeper business understanding and higher business value in return.</p>
+            </div>
+            <div class="principle">
+                <h3><span>02</span>Practical</h3>
+                <p>Opt for the best fitting solution for the client rather than the latest technology hype. A solution that is as adaptable as needed with minimal complexity works robust and reliable in day-to-day business.</p>
+            </div>
+            <div class="principle">
+                <h3><span>03</span>Value</h3>
+                <p>Define with the client what would be valuable and how to measure it. Tasks and metrics derive the path for the data journey; ongoing dialogue keeps it on track and addresses obstacles early.</p>
+            </div>
+            <div class="principle">
+                <h3><span>04</span>Adapt</h3>
+                <p>Business changes innovatively, so solutions must adapt. Data-driven solutions need to be aware of changes and have the ability to work with feedback.</p>
+            </div>
+        </div>
+    </section>
+
     <!-- Skills -->
     <section id="skills">
-        <p class="section-kicker">Capabilities</p>
+        <p class="section-kicker teal">Capabilities</p>
         <h2>Technical skills</h2>
         <div class="skills-grid">
             <div class="skill-group">
