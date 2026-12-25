@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 768">
+  <defs>
+    <radialGradient id="vig" cx="0.5" cy="0.4" r="0.9">
+      <stop offset="0" stop-color="#1a2430" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1360" height="768" fill="#10161f"/>
+  <rect width="1360" height="768" fill="url(#vig)"/>
+
+  <!-- layer labels -->
+  <g font-family="Inter, Arial, sans-serif" font-size="19" letter-spacing="7" fill="#8b98a8">
+    <text x="150" y="222">INGESTION</text>
+    <text x="150" y="414">PROCESSING</text>
+    <text x="150" y="606">PRODUCTION</text>
+  </g>
+  <g stroke="#2b3a4d" stroke-width="1">
+    <line x1="330" y1="216" x2="420" y2="216"/>
+    <line x1="330" y1="408" x2="420" y2="408"/>
+    <line x1="330" y1="600" x2="420" y2="600"/>
+  </g>
+
+  <!-- slab: ingestion -->
+  <rect x="430" y="160" width="740" height="112" rx="16" fill="#161f2b" stroke="#2b3a4d"/>
+  <g fill="#3fc9ec">
+    <circle cx="500" cy="216" r="5" opacity="0.9"/>
+    <circle cx="610" cy="216" r="4" opacity="0.55"/>
+    <circle cx="720" cy="216" r="5" opacity="0.9"/>
+    <circle cx="830" cy="216" r="4" opacity="0.55"/>
+    <circle cx="940" cy="216" r="5" opacity="0.9"/>
+    <circle cx="1050" cy="216" r="4" opacity="0.55"/>
+    <circle cx="1120" cy="216" r="5" opacity="0.9"/>
+  </g>
+
+  <!-- slab: processing -->
+  <rect x="430" y="352" width="740" height="112" rx="16" fill="#182333" stroke="#31435c"/>
+  <g fill="#3fc9ec">
+    <circle cx="500" cy="396" r="4" opacity="0.5"/>
+    <circle cx="560" cy="420" r="5" opacity="0.9"/>
+    <circle cx="630" cy="390" r="4" opacity="0.5"/>
+    <circle cx="700" cy="424" r="5" opacity="0.9"/>
+    <circle cx="770" cy="396" r="4" opacity="0.5"/>
+    <circle cx="840" cy="420" r="6" opacity="1"/>
+    <circle cx="910" cy="390" r="4" opacity="0.5"/>
+    <circle cx="980" cy="424" r="5" opacity="0.9"/>
+    <circle cx="1050" cy="396" r="4" opacity="0.5"/>
+    <circle cx="1120" cy="416" r="5" opacity="0.9"/>
+  </g>
+
+  <!-- slab: production -->
+  <rect x="430" y="544" width="740" height="112" rx="16" fill="#161f2b" stroke="#2b3a4d"/>
+  <g fill="#3fc9ec">
+    <circle cx="500" cy="600" r="5" opacity="0.9"/>
+    <circle cx="610" cy="600" r="5" opacity="0.9"/>
+    <circle cx="720" cy="600" r="5" opacity="0.9"/>
+    <circle cx="830" cy="600" r="5" opacity="0.9"/>
+    <circle cx="940" cy="600" r="5" opacity="0.9"/>
+    <circle cx="1050" cy="600" r="5" opacity="0.9"/>
+    <circle cx="1120" cy="600" r="5" opacity="0.9"/>
+  </g>
+
+  <!-- flow connectors between layers -->
+  <g>
+    <line x1="800" y1="272" x2="800" y2="352" stroke="#3fc9ec" stroke-width="1.5" stroke-dasharray="3 7" opacity="0.5"/>
+    <line x1="800" y1="464" x2="800" y2="544" stroke="#3fc9ec" stroke-width="1.5" stroke-dasharray="3 7" opacity="0.5"/>
+    <circle cx="800" cy="312" r="6" fill="#3fc9ec" opacity="0.95"/>
+    <circle cx="800" cy="504" r="6" fill="#3fc9ec" opacity="0.95"/>
+  </g>
+</svg>

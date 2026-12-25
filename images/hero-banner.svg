@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 768" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d5aa0"/>
+      <stop offset="0.55" stop-color="#0a4277"/>
+      <stop offset="1" stop-color="#05213f"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#1a6db3" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1a6db3" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.7" fill="#8fd0ee"/>
+    </pattern>
+  </defs>
+
+  <rect width="1360" height="768" fill="url(#bg)"/>
+  <rect width="1360" height="768" fill="url(#glow)"/>
+
+  <!-- decorative dot grids -->
+  <rect x="880" y="84" width="112" height="64" fill="url(#dots)" opacity="0.35"/>
+  <rect x="1226" y="612" width="112" height="80" fill="url(#dots)" opacity="0.3"/>
+  <rect x="120" y="120" width="96" height="48" fill="url(#dots)" opacity="0.18"/>
+
+  <!-- faint concentric circles -->
+  <g fill="none" stroke="#9fd4ef" opacity="0.14">
+    <circle cx="1288" cy="96" r="26"/>
+    <circle cx="1288" cy="96" r="44"/>
+    <circle cx="1288" cy="96" r="62"/>
+    <circle cx="990" cy="648" r="22"/>
+    <circle cx="990" cy="648" r="38"/>
+    <circle cx="990" cy="648" r="54"/>
+  </g>
+
+  <!-- network edges -->
+  <g stroke="#4fc3e8" stroke-width="1" opacity="0.32">
+    <line x1="1050" y1="180" x2="1150" y2="120"/>
+    <line x1="1150" y1="120" x2="1250" y2="200"/>
+    <line x1="1250" y1="200" x2="1180" y2="280"/>
+    <line x1="1180" y1="280" x2="1080" y2="320"/>
+    <line x1="1080" y1="320" x2="1050" y2="180"/>
+    <line x1="1180" y1="280" x2="1230" y2="380"/>
+    <line x1="1230" y1="380" x2="1120" y2="450"/>
+    <line x1="1120" y1="450" x2="1080" y2="320"/>
+    <line x1="1000" y1="420" x2="1120" y2="450"/>
+    <line x1="1000" y1="420" x2="1080" y2="320"/>
+    <line x1="960" y1="250" x2="1050" y2="180"/>
+    <line x1="960" y1="250" x2="1000" y2="420"/>
+    <line x1="1250" y1="200" x2="1300" y2="300"/>
+    <line x1="1300" y1="300" x2="1230" y2="380"/>
+    <line x1="1120" y1="450" x2="1180" y2="560"/>
+    <line x1="1180" y1="560" x2="1280" y2="520"/>
+    <line x1="1280" y1="520" x2="1230" y2="380"/>
+    <line x1="1180" y1="560" x2="1060" y2="600"/>
+    <line x1="1060" y1="600" x2="980" y2="540"/>
+    <line x1="980" y1="540" x2="1000" y2="420"/>
+    <line x1="1300" y1="140" x2="1250" y2="200"/>
+  </g>
+  <g stroke="#f2a93b" stroke-width="1" opacity="0.3">
+    <line x1="1180" y1="280" x2="1120" y2="450"/>
+    <line x1="1050" y1="180" x2="1230" y2="380"/>
+  </g>
+
+  <!-- scattered small points -->
+  <g fill="#bfe6f7" opacity="0.6">
+    <circle cx="905" cy="300" r="2.5"/>
+    <circle cx="948" cy="520" r="2"/>
+    <circle cx="1330" cy="430" r="2.5"/>
+    <circle cx="1035" cy="90" r="2"/>
+    <circle cx="880" cy="430" r="2"/>
+  </g>
+
+  <!-- network nodes -->
+  <g>
+    <circle cx="1050" cy="180" r="7" fill="#3fc9ec"/>
+    <circle cx="1150" cy="120" r="6" fill="#3fc9ec"/>
+    <circle cx="1250" cy="200" r="8" fill="#3fc9ec"/>
+    <circle cx="1180" cy="280" r="9" fill="#f2a93b"/>
+    <circle cx="1080" cy="320" r="7" fill="#3fc9ec"/>
+    <circle cx="1230" cy="380" r="9" fill="#f2a93b"/>
+    <circle cx="1120" cy="450" r="7" fill="#3fc9ec"/>
+    <circle cx="1000" cy="420" r="6" fill="#3fc9ec"/>
+    <circle cx="1300" cy="300" r="6" fill="#3fc9ec"/>
+    <circle cx="960" cy="250" r="5" fill="#3fc9ec"/>
+    <circle cx="1180" cy="560" r="7" fill="#3fc9ec"/>
+    <circle cx="1060" cy="600" r="6" fill="#f2a93b"/>
+    <circle cx="1280" cy="520" r="6" fill="#3fc9ec"/>
+    <circle cx="980" cy="540" r="5" fill="#3fc9ec"/>
+    <circle cx="1300" cy="140" r="5" fill="#3fc9ec"/>
+  </g>
+</svg>
